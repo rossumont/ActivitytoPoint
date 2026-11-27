@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="เปลี่ยนกิจกรรมเป็นโอกาส">
+<meta name="theme-color" content="#FDF8EF">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAkk0lEQVR4nO2dyY8kSXbev2dm7h5b7lt1ZXXt1Uv1wplpaoaUoOVAAkMIAnTQRbroXxMvEkgIhAAeqAEEDHkQt5kejoZkd8/0dHVVd2UtmZV7RoQvZu/TwSOzsqpyj8hMj+z8OoDKjszwMHf/+XvPzJ49k5Cu4lKX2kvmvBtwqerqEo5L7St33g04LxHkK2+IoHxDsMevIGfWsuroOwXHNhBiRByMgxiBQEAqqNsEEGJEDFj+p6AnA6jAdwuU7wIcBAkxYmKIA8CQhnw1ZMshXwv5CjXXfIOhAxEAIMU2TDwqJrbxpI3HbTJlojFxTQCgpxagfhcoudBwUCEiJhYTMWS++7TYelC0v/GdJyFfUd8BPQGQIqZ0JwB6fqX8LABxxjVsPOkaV6Pm9ah129XmxDWoBTUvsTvXkzxFyUXsypamwoqtgb7oPM7XP8/WP/OdBYYuAIgT4wDTMxWHHIyAUj3oAYitu8Z8MnY/Hns/alyDOIYUDBfSkFw4OKgwztiaFlvp2q/S5Z8Xmw80dMU4MXHvKSe3jcTRJdtOR6k51Rtbj0Zu16Z+tzb+sYlaGlKov2BW5ALBQYUY4xohW+2++Jt0+ee++wRixCQQcyIg9pNABFRqBqqrX61N/W59+vdtMqG+UzZjQF90zroYcBCk2Do1T5f/vv3s//juc7GJmBhAr5dxGhIDgJozZK4+17zyB7WpH4qJGboXw8sMPxxUiDWunq1/tvX4z/PNBz0sqIMzFQdLIKZEJB653br2H5Kx++q7YBh2EzLkcFDF1hiyrSd/0Xn+lwDF1s8Qi90SiGHoAtKY+3etq38kNmFIh5qPYYaDaqJWvvVg4+v/UbS/Ma5ZhgLn2SQxINW3o+b10Vv/OW7d1mJrePkYUjgIQGyju/R/N7/5n1QvtgaG827VtsQypGLcyPX/VJ/5Vwyd8t1zbtXxNYxwEBCx9a1v/9fW0/9tbB1iz9lgvCkxYNDQbb3149bb/5GhWzb7vJt1PA0dHIQYgVl/+N/TF38nrgHiPCKMo0ggoO/Upn80dvO/ELunb4ZDw+UOCRgRu/7gj7tLfyOuOdDRi4GLIMU1u0t/s/7gj0UsYCrc2j00RHMrLHsEa1/9t3TlUxONVijIOEBUE412Vz4lMHb7v27TPBz2Y3gsBym2vvntn6UvfmbcyHCQUYrBuJH0xc82v/0zsfXXk0UqrCGBg8FErfaTn3Se/aWJh8Rm7BaDiUc7z/6y/eQnJmoNS/uHAQ6quFa6/OnWwp8b16xcx+SIohrX3Fr483T5U3GtoTiL6sNBsbFPn208+hOIPe/G9C2xG4/+xKfPxMbVD06rDwcA2Xz0p1psiomqf0EPFMVEWmxuPvrToYhJqw0H1bhm5/lfZWufiWsMhSk+RFRxjWzts87zv6q+i6wwHKSYuOgsbD35C9ObTrsQohpb33ryF0VnQUxc5c5LheEAIa795Cf0bZjhjzZ2y1j6dvvJTyCuyo6yqnBQxdbyzd+kK78QeyEcym5RxTbSlV/km78RW6vs2VUVDgCQzvOfAnqkNOChkwignec/rXJkWkk4SHH1fPPLbO2fq/xg9SWq2Fq29s/55pfiKjpsWkk4AICd5z8FQ5UfrL4lYOg8/2llw44KwkGxcdF+nG98cWHNRqkyrtr4omg/ruaYWAXgIEC+fKkCUbb8D/Q5xAGy/bpIEpYvcerzdOUfKBFVSZDkG2u8z0vnNGW/c/ZGYIwYeRl1imFopxufwiklhVAogIDmVUqqcf2OKiEEgEB3XhACAhvC2s/MtT9AnADbZpLlikxqL5VJziUoP9tMsJIJY8QaiIBk7jXNmBXazUBquwsaLTbSlV8IjNoOjKfJabqwKU1G4wEIDWhfLoqvqggBRKAGXiQAUEYFGwUaBVuBSWCcYwQMtckfmGjUiNZrsRHUkiiJbJJY52y5hpdKVQI8S0zOBI6SCWvEWpDaScN6O6xt6dpW2OoyyxECw+6cLmNsrfwkAAohgZLTdeg2NF7ReI1ugyYXGtBVjxJhj4lCRAOTLic7OtPRuS4nc456JoQjt326iIbuThKhCIyItSaJbbMejbaSsVZttBnXahEECAzK8s9O/TROFw4SIuIsAG13/dKaf7YSVjc1zXu/MgJjgDfO9fU4tOdZhAYAjafb1GQx1J5qvEKTCx1YjqKeLyJCiEFhxAcmbZ1bDzc39O2ME4ExAJHQ8ymg7G5qb5l/KZZPkyqVJCGCWuzGRpLZyeb0eKNejwBoUPJ0DcmpwUHCiESOufdLa8W3i35pjVkOEbGmBwTeqKFz2EG3fxDQCi0lMNoI9W9D/bFG60ILulf/8swkBCwKkdDVqbVwdyXc63KSdCLBwAsU247mGActAxVQFUGVRBLbqfH6/OzI9HjDOEOvemqInAIcpUmIHLO8eLyUf/M8rG4CeMnEYGLx7YPQCS1tGuqPQ+NhSF5s+5qz44MwJRZb4eqLcH813PFsiHgDL+BxgdhPJQAlJQDGR2rX5kbfmmlFsVWvpYEZrAYNBymRY1C/sJT++hvd6MCa0q2cWv+sPKwRdZQQGt/4kS8YrUPjXfVYTktlbGGRdzn1zH+yEt5TOiu5IAyKiTdVQuADVTnSiO9cn7g6MyJGgg+DNSGDg2PbYPil1eyzh/7FulgDe6pYvN4CQEQjmty3vvQjv4EpoKeYH0QYi0wRP/M/WPTf86xZyQTKMxk9Kj1OCBqUU2P1d25OTU7UB2tCBgQHKc4xhOyLR9lXC1BK5ACeR3RIwIhGGq8U478MyXM5FRMiAK1kG+Htx8W/2dIrTtIzw+K1dkDE+yAit+bH796YtFaC14GYkEHAQUocheX17i+/DKtbErtyDKP/xvXTpjIy9SNf+NHPAIB2UHwQYhAAPvE/euY/AcQiP3ssdqu83oXXsVby4b3Z8bFaKLR/PAYAh0Quf/Ak/ccHVBVnzxuLHZVeJg61Z/nEz2A7YPxyCPLkBzUWWY7Ww/wPN8JNK13p9UHOXyLigxoj929Pv311TH2/J9sHHGVn1drur77Kf/tYoioYjDdFaEzXzif/WpNl0Vo/fBDGSaetb32V//uMow7p+RqMN7VjQm5fG3//zoyGvkKQk8JBwhiQ3V/8pni8KHFUPSx2pGAEU+QTPwv1BdETzn8Sxkl3Ndx5mP9hQGxRVI2MHYkgL3R+tvXRO3NGRJUn4+NEcJCwBsrO33/mny5LUuksWQAAy7mYfPJvQ+Mb0eS4fJQ2YzW8+yD/MUDT66lWVyKS5X5uqvmD+28ZgZ4on+5E7BsDZefvPvPPVqRWfTIACCRANF75ke1cp8mPNQJBGCfpSnj3Qf5jgUrlyQBAsha7xZXOLz57qictpHv8D5FiTffTX/tny5JE0OqTUUoAhTBe+ZFNZ3FkPgjjkG6Ga1/nPwYUGJoaG0omkX2+3P7Vr58bY07wCB8TDlLiKP3VV8XCkiTx8JBRSgAFGK/8nhSjEH/obSbEIu9y8kH+RwDN8JBRSskkdk+Wtj7/aslGhscE5DhwkBJH+VcL2W8fVzsCPUACUWgtXvk9aAQ5+GaLgQYkD/I/KtAw8NX3Jm+KZByZrx+vfbOwbiN7rJt2ZDhIcc6/WE//6YFEbjjJKCWQ3OST0dr3IQeVQiBg4L8p/m1bZy2yyvZNDhUJ58znD5bW1rvWydFv3ZFP2Ai9T3/5JfQUpv/OWoYmc52bdus2Tban8SiD0MXw4bK/H0l3eMkoJQIl/vHLRe+P0a092jmT4lz2+aOwtoUKjYH2JZoi2vjQFKOQ1xdAlAk7qU4+Kf6llWwYvclrIuGs2djKv3y0bNxRg48jwEFK5PzzlezBE0mGNNR4UwKohFq0/jt8Y8xUABF+W/zrgnXBBVk7QzKKzMMn68srHeuOFHwcAQ4RqmZfPDrvDLyBS2hyk87b7rXdPVtCLLLVcGdNbzsZ4lDjTQkA4stHK0ccMz3szEmJXPHNon+xLm6o49D9pNHm+7vTPgQMiJ8WP5Rh66kfKhLOyfJ69+nipnGHj3wcBocIC58/WBA7ZDU0jyaBeJNP2O7bNAUghLGSrYZ7HZ21KC6GQ3lFhDXy9cJa8IfP6R8IR2k2Hi+FtS1YewHZAABQ1G3dFY0ACjQwee6/JxIu5OkSsNasb2VPlzYPjUwPhEOEedEzGxfQoZTabTyCRbES3unorMXx5l+GSCStkYcL66E4JGFsfzhIca54vtozGxdR7K1SFIq69i0hFOZFuC9vdG4vmKw1G1vZ0mr74MjjIMtB0n+7OPxDXq9oGwgYqKN38AYq4llM22x6k/PdcMWgUAFFKXouebBnIcHC4ibIA+7uPgupSbE2bLb98lqVMv/6EiECWngBPFxXGl3byKSWS6JiPWJs3fDGjDKmBIoGCcH4YIpgPEUBkYOu5DCJpLNmeS1tt/NmIw5h757t/qvsrfFLa8z90M6xvVS5usQheLhNM75pxjqmWUgcxIIolyUKCESiMFBhBCIqxwVEVYK3RWHTwuYUFV6EkQ8RyYuwtNZtthLsE3zvD0dQ/3Rl2H1KaS0cfIFoxc6u2clMahQxVAEdPXod9PI0dXugiL1/AQCGLimipKgH4zPXzaOuShh+RCgiiyvtG1fH9rvH+8BhjXZSXd8a6n4KIRZBYZbs3KqdySQxUIMgL2/+a5dlv6tECgFYukY+mvhG5jpZ1GGvdshQioQ1srGVpWlRTyLd6y7vBQcp1vn1Lc2LoZ6dd/Sbduy5u9qVhoG6XkKGnPh8CEJoaBv5aOzr3WSjsNnwmhBjJC/CxlZeb8Tcq1u774mFlY0hxaJ0JQI+d1e/ie6kUncvFzQP5hso6uhG0sl6PkJUebeoQ0RidaO732/3cStBw3obZvhsZrkcLcAtRDc27ZhlOKVFR2UXt56POI3a8boaHUIXQyNYb+fUvTeP2styiLDw7GRiKrhI6SCVQYaX+GF8b9OMlfHm6X6jaORrI+mkUTt0IyLlqrRuVngf9rQDb8BBwBhNM83yYdstVwy0kPhRdCeTujurlE+KWnUj6YTh8PEhRvI8pFmQveh48/ZTjGg3ZwhD1Y8VgQbYR9GdTGr2bJOBKdzmY8jmrkUQgma5h+yRW7qPW+lmw+VQyluyEN1IpW7PY9ERhVajZj52xt/bt4REN/O7x3V2tLfjYAhD9ACUocaSvbJpxs/Mm+zRDNHI12pFiyfvLJ+DCISw9+LyveHQTnqa7RmkSjI2zdiSu3LG3mSPxojWi1bkk+EKPrrp3pH7PiFn36UdzkwCKsxzd1WAKvh7Ao18RIZqxt/vkw+5DxxDcmql2Vix011pmKqkidNqlPgGZYgesL01XJ3V1yVQj2jVzhhodVaXUFgrGoZDnyG1DxzD0FUhxEJX7WQ5ozaAIw6sNiSNuqSoD4vx2O9u7w2HxNEptmVAEjDArtmpPudNytEcEuqhvnel+h3iEcahLkNiPOJobwz2gaMWn2ZjBqAy2mibkUxqFifcGr5XQSunKqJYmqOmOWqiWFRR5OynmhZBqy4K0ZvL6SqoJN4b4r0n3iRylfHg+4vYNKMnthki8AWjWK5cjydmXa0pzgkA75m2ubrolxaKIqeLjrEs/bXmuVBPo8KWmxxAe30pkeqERwAEiNzeNmKffI56UvGxcwGDuI4ZOVkoWpIxMetuvp/UWgYKam8NRxRJPGlGp+3c9ejh59nqoj8pHzRa24qaAIVqEKwWht6ysOoNQlnz+bxBoQjqSdRLlXxVb8IhVJp6Uu3FjyLQVGq5xHL8sY2SjLduxjfvJ1SG/JXtS0ioJ4CkLu/9bv3hZ9nTh/kJ+KAgCnQqqbNSXvrenh80DI650ywKqWUu50cJCedskjhwjxzjN+AQQNXUYlOLtd19ufdFlUTAUlPbUDGOxxsVfWkz7sfqib0Ci16IGkDlzftx2tET2A8CFkgKTZ2YMv9jZ6MHsbk0ctsQR8s8Dt04dCxzAGe8bluVjbqrxVb3GgfbqymkOCeNGqtcp0WQSe0EI6JUuFhuvp9Qwb1zXF5+BQkqbr6fuFhOtk1lsndiNwUqVIBe4k40vp5c2YxnC1MXUM4qhhWBkvVatF9Fhn04NWLHW5V1KwIqJJPkuMlIIvCes/NRrWX0CCkJZR5ArWVm56Nj1cTBNnVOeXBRfgFL7nLT2IhndyFyBhdfSIy3kj2nZHHAIJidGq1yJhghAcceRSBhrEzMuuM9nIqJWWfsScJSq0dNaBaogLmpb8Szm/GMl5MaqyOLpBGZGK3tGY1i33wOVTvarHJpYsIGiQQHO4Y3PkXEidSawiNXfBYBlbWmxMlJYlLL42W7byPS2EiudKLJ8p3jfevRm0cksR1pxtjnauxjOYKaWmInRxlOVBe5mhKQiGJxx6moh+2aJ1Esh8Qog1O5Q2DXja4nVwpTOw0TIoKgOj5aS5IoHG9WFoARd2Vy4G261NEl0CDRRjzXjcbkdBZAzE42D8B9vyl7YQhuetwkEXQIBoCPJEIERc5jh5YC71nklFPfM+6NrwYF7EQTm9F06eIGdWRVJpGbHq8z7FviZ3/LEdS0am5uspqZxoJgWfCY+3OJIM+YtinmqJ6FhBhJ28yzY29MIUQQ9L+cRai5a24kswo7ED5EJATOTNZrteiAZ//gsk9w12arkUHzugQ8wXybCDRwddEfb6jJYHXR6z51Cg5WMAOAA4BQvdQ2kitBokGEqBTB/OzowX+0/0USoffRzJibHqP3lTIehBgwYXbcQboytFxcKNItNUcoO0LCWKRburhQHDuMBQB4I4OKYgUaxG4ms9vdtJMeR1B4nRqrT47V9cCycYdYDhgT371WxWxqImF6gqsuBj7nw88zMTgkhiBEIAYPP898zpOt8MrsIB+qMoVlI54L4vrgQwS4eW1cjBycCH1YwTjvo7lJOz3OokLGQwAVU9OO4bGnZEm4SFYX/cPPcuNELMjXTUj5jlgYJw8/y082MVvu35G5fUYfTyoB1bitaFpxkgVUIvBep8brM5NNPWyH0UOL1AJG4rvzx23EKYuEJMxi5ieYzCz5ePow/+Ln3axLG4t1L6+SCKwTG0vW5Rc/755sShaAEN5K7owZtN0VqrdJO546cSrSrfkJkcP9wf6VfXoNERY+emsqujpdLCxVpwQUIY6+oZupnTnBQqYd+7G1Fmbmo93JPkXBtK39J/sI0I2MCk5jBa1Qc9vouPFGsXp0h1duDPjWTGtmqnmUIrWHwdFrCZP3bviltYqQ0ZNgRDdW7fTJPl3yEQIWHuRPHxVxIlEsAIqceUYNtE5OngYGAGjHBqc2MiLUbjTqNItD54h8kIgj886NSR4t6fYohfGBEOxEK3nvOvOqRB5laNbUzYTpCWbgSpVZolEsxqDI2d7Q9oYWOY1BFEs/u+QKkVtJIxm4T3ntW9rRpMqRNtsWkcLrveuTrVaiQY9yF49mkUSYF8nteXdlsjqRaZljPB6W2d/Q4U66uXEw7mUyej8SYKNmwqlfJ6pxnWjiUPsmgsKH2cnGjflxPaxw8Y6Ovo0XANa/d88kMaoxGydggJkIKwkzHUgC1YCmLwQorGwk9lTNRu+7qJlt5a5xwMiYCIKyFrsP783iOAHQka+pCIOaZq3+yTvEG52/cxJhHIqJsKQwZ5Idc7gICLFeM8Gc2dAyu27sgPxCEiA+fme2XouOtTv1cR44ERbevTVV/+gOfSUmXMrIYzK8qLOjOJLrPW0ZInOyXrPmrFbaC+hNktnmnjP7IvBB79+Znp5qBh+OddOOaY1FmBXx3WvJvbeZ5VXggxADnfNPdtWaPcfGAMByw+nZLrMXsutGKa8H5iLI8nDn7Ynr1yYO3SPhTR3fVYswK2of3orvXmNWnDsfpfEY0fUZ/yygn0HlfkXAEqsN247lzMzGzperiTL7SuRRjmrcvjbx7q2pUBzPZpQ6URwnoA/137kb351nev72o+RjJjwb0TV/TnyUZLRjs9I4izh0rxYws62dyKO0Gbfmx+/fndFwwonhkwf5JR+1D26x8L3mnKcEwHzxqMZuGFDSw9FVkpFbWWyd28ppAb2JC5OU9cgLr+/dmrp/d0b3Kel0FPXVA2Thkw9u1b93D0r6k/I5GJWz6+FG8VXC9Cz9yw4ZT0ZdMEeYsThFSW6bPijJj+7N3r01Ffqr0CQhXe2rPaTEkV9czX/5W7SzwvVRWrxvlcNiZSnSrqk7+tMOUXtkOHky4rw9XzJQOtgr8uKjO1OTE41QhONGoK+p77EjEc3yaG56/ZNrD0eyJBjhYHKfTtIWMMA65jeKLyeLDeltCHpKd4wAHNGOzcJoFciACAs1t26+NTnZ8Pmx+yZvahADi0bgw8N06e+vZZ/OZ4VF7AU4J0SEQlv3isavVye+EVpDO/DajxQaWqFZbtinoy4cZf77TERgYZ0IOpDi00eZlT1EBlKEfLm7Vqd9NO6XGuHdpejaunUqhSHkLBxNbxW7wgbZqOkXM8XCaBB52K1tTK/cTLIWJQykdj2FRo1RlyVbLya/7vCOKcYgp+6/jtY4OIOlNosBxVz9wkHAiN3MtrZ8asUaz9TxF1ezhxPm3aVobssKxBvylPYuKO0TYQkbpBPxq9n84YT3hpEKGHUaq49rG2MbV8Y23orzuhqlBALHHaMqXaXQ2mDyuLs++nR95Lm61LZnifFTOK2TiIAVtHNuppxsimq/F7xvy0HCmtVswwdvXUzAEFZlrc6/u55Ptc2NNXdly8Ze1LCXpz8ISkoTYAgXBOB6jY/GiyejoRtpFCQKUt5Mow7g6vjjjZHF0c250c3ZOG8Asnvnx50UsN2Hx3aoIhChKYua53FnY2RxY+R5sLnRyKij3ajCmP1LCbzHaoeTreMuFd1DA3ArIFeyzd3jHBQ4BYAXzfCiGUYyc3XDXd20I5nYICoMZvu2HHnQe+c2CmEIoyJA6vis5R+PhRfNkFs6ldgLX1kqQgA2RJSwOv7txsizWjra7EzW01Hna1Zd7wTktbjVlHABUBOKqNutbbQbK2ltI9jCqLUhYhl42zaqtwntSod3BnGcfuEQEVDX87bBK16u/DFSAdGO+cVs/tWUjKVmbstOt81IbqKAcos0FXLbEry+2nvbxhiWTAiAYJg6rtbD81Z40dROpAD2wmLXYYSAlHe03VxpN5dtiKKinuTNOG9GRc2qs+FlAcVgi2B8EaV53M7idhF1gy0A2cFiO8IVmBSSg0l17IcRrKfEILIq+oYD4tV3fGr2mk/oxYmE9ULBSkNfNINTaeQympnx1IykplFIHCTS3u1/ucyDUEMCwSC1TB23Eq7XdL2mW7GmjgQspeRvPyxeaYwQgFFX/pwlW2ltAwBoDGV3WUhKUCFEAQiN0Bgt0eGrHR8BAkwOX69ITErCCDo5vaL/vRv7dyuShiIPxQG96h174BSgUNCOuZn4x2MwFBcQqSRehGgU24gJhMgcCwtvmFsWFl4IgaEY4iUTOO5N6V0woSmLDBMASNm9fk4MjfR+y92fekMKyaqAxY5EkAekHs2+zVlfcBA0IoV6z3CU+H/nRlrCllmMAgpSx25EAMs7jqTsUVAEO/vNI975yJsO6KTt3/V/rx3uKE+dQAgp+m3HQCWAVxSBAtH+LtIAAlKvgeSxxuNeu7Vmp8LJa75Bdv39eY2qHSo59Z3kjisS/oR1e19R33CIdEIaqFb6Wp+xbev7bc45yFRrbxoRhIBOvp123cclHcAo63DtLXIKquLpDySBooplRi9VEV3Ccal9NQA4TP9zw8Otyp29YDCbifcNB9l0dWuGb7/dgSk0zrsFr4iEtWgmA5hbGUxAWrln50xVubOXAbWpLzgEQmrdxrGJtBpr4M5WBA20Vp2JFQBKxBb1SPravgpA/5aDYGRd4mKS370+LQEDRhhY3a9+VVYGSJxER6h4dqj6hoM0xraihqLv3JJhFCNogirt1aVAKxHT96wbBtOVFTMRt/idcysCUWgDjCrlVqiYaAzGiPeffQ6Qk8moEVOlS3Q2IkKrWmNFhDGYbAzGhvd/YgLqeNKKbfRd7M2GQ+q8nrEIxA7jdaDPCVkA/cMhgDI0ovp43PJ6pIn7iyKFxggjfU+MD0wi8IrxmjRiGcgG3QMwiSTE2CuNSeV3JyYViCKMgLVqRaPElVGRQUSjGFBAClDnmzORdd+lsJQIU+BJKsWekkhEBvNjAwv+BjNCqhrGayPj8UjgGZctOS8RjOAnK+RTgKAYb8h4Q3RANdsGE2mTNOKut2aDDiIDqeoSSEAYR2hWyKcIguL6uByl4P8RNRg4RIQMN0au1Fz83RhHJ/K5lwtvKiAlahFuTBgOrlrbwProqqEZN99uzRX0F30OPyCMwE9VZDkCyjKjAW9PmGZdBrix1uAGcAQA743N2ws+GiYQRXGlagOjVnBvesDDcQM7nEBC8FO1iWvNmVyLixuWKrSO4kp1VkGKIPe4NiZTLQkDLS89UNYEEHw8dcdd2NwfgQRkNyo12UbCWXw8P/hyZIOEozQe47XxO6Pzebh4xkOAgDCK4kqloo3c486UGW/KwHdqHLCXEhHSfzR1pxXVwynvtn0OEiK7DVaiVHKpoGgl+Oiq5SnUox/8jKKq1lztBzPvBvZbsKxKEkiBfB7FdKXMRlD84G1bi09l99/BwyEiIRQ3Rq/eHr2ahdxcBD7KUa8m0tvViUONIPO4PWVuTJnBxqEvv2LwhwQgoho+mXlvLG4WF2GqliCQvgtGFYlDy4GNsZp8ct3qqeF6KnAIQGri4t+f+0ggWhkPfSIJpEB2B36yOg5FCRH8/i2bROg/kXg/nVYWk4gE9TPNqR/Ovu91eMdMt0ON7AakqAgZIvABP7xuZ0YHPLDxmk4xxU0gwed3Jq5/f/pe12dDyIeB5PDT6L5fHZshgm6B71+zd+ZMOOVNK043/1FEQsg/mLrz4eSt1OdDxYdAcvhJdD6AaEX6riJIC3x4xXzw1qmTgTNIji2zPT6Zvf/B5M3UZ0MSnAqkgJ9A52PADCYhs/82CdICH1wxn9ywg8rYOFiDKDV5BAX1n8y+b8X+08oDZ5zBIbuon6sEkqOYQfd+RcgQgRKFx8dXzfeu2RDOqEF975pwZBG0Nv5y9dHPFj8XwBlbtcwPKbtZ4pHPI30XYBXIMAKvIPAv3rb3rpyFN9nR2cGBbT6ebi3+9bN/7PossRVaYSsiZRqbLe4wvVGRSl/lSFc9wr+8Zd+aOFMycMZwACBpbdQuOn/77J+fdJZiE4nI+aYll2FQGvKpWgvpu8vrk7W4APraqHwArRKQyD2ujsvv3bDN2un2WvduwxnDgZIPYwF8sfboVy++ykMR2wivF348CwkgIrl6EHfHrn1/5h0w+oeF7LdLBBBb8Dwio5KA3CO2+HjevjdnwPPZ5/kc4EBvEwIxNlpL1//fi98+3loEEBmHs0JEAIgEDV7DdH3846k78yNzDAGiYmRhVX/1RF9s0VlYc3bYlre/CABwbVx+Z96ON0V9/1VYTtqec4GjVM+EiFnYev7Z6sPnnRWBRMZBcHqORiAQBA2eYTweeXf8+t2xeWNc2M5eI2EdNOC3L/TXi7rWpTOwpmzwKTXqJRYk5kbk/hUzP2FADDxF43itOkc4sP1MWhOB+nhr6fO1h4udVYLO2HJl9qAe2pIJkl6DkuNJ693x67dGr0Yu1lCUluxlqwgRGIvC4+vlHiJG4AxEBmlIyhuvRLnB9+yIvD9nro0ZGAR//kU8zxmOUj0vYxypzzrLX288edJe7oas7PEamO01AMd7dKXXOQVRMqGRdbP1iZsjb73dmo1sQi10/9rLZZF5sSg8vl3Th8u6uMUi4CUlODYogpceQrXXR61HuDpqbk2ZciWjhh6d565KwFGqrJFtjAPQLjrPOsuPtxZfdNfTkCvViDEiRowc+kARBJVUqkIFEptoIhmZb81cbUyPJy2IPRiLV1vVQwTEWodPNriwpqsd5qHcpar3OvxIBAFl72UENYfplrk2LldGpFkToEJYlKoQHKV6jkYsxALaKbqr2eaL7tpytrFVdFOfF+oV3PsqkhAxEGtMYuOmq00kIzP1iclkZDRuwlhoCFQcs1J7eWAIrAEMELCRcaXNpTZXO2znzDxCgAJ7h44EBEYQGdQiaSWYash0SyYaphGXdQpQ7gxcHSxKVQ6OHZGEwIqBWIhAtdCi67O2TztFN1Of+izb3sqjjG1bruaMbUb1hksarpbYCGIBgKrU8oD9+PFycy8RGLMNgSLz6OTsFGjn9AFbOcN2sQECiUMtksSiEUszRj2SyAGmN/oa2DtgNVVdOHbUi0oFpqyHW+6KWQ4SvaayFDwIklCSvV7PoKeDd7aAE+m9ejjsuT5y502Cum1gqmcn3tQZTbz1o52nvYwkwHBIECjbnxo8Fbu+YWe7D0K5FxN7fUxe/WzFNQRw7Nau+14hDdH9PpaqVOzsUhXTJRyX2leXcFxqX13Ccal9dQnHpfbVJRyX2leXcFxqX13Ccal9dQnHpfbVJRyX2lf/H4hAnOfpflY4AAAAAElFTkSuQmCC">
+<title>Turn Activity Into Opportunity · แอพเปลี่ยนกิจกรรมเป็นโอกาส</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --gold:#E8C86A; --gold-bg:#FBF3DE; --gold-dark:#8A6C14; --gold-soft:#F6E7BE; --gold-head:#EFD79E;
+    --silver:#B9C0CE; --silver-bg:#F2F4F8; --silver-dark:#515B6D; --silver-soft:#E3E7EE; --silver-head:#D2D8E3;
+    --blue:#A8C8EA; --blue-bg:#EDF4FC; --blue-dark:#345F8C; --blue-soft:#D6E6F7; --blue-head:#BFD8F1;
+    --green:#A8D5AE; --green-bg:#EEF8EF; --green-dark:#33703D; --green-soft:#D9EEDC; --green-head:#C3E4C8;
+    --red:#F0AFB7; --red-bg:#FDEFF1; --red-dark:#A04653; --red-soft:#F9DADF; --red-head:#F4C7CD;
+    --other:#C9B6E4; --other-bg:#F5F0FC; --other-dark:#5E4189; --other-soft:#E6DBF5; --other-head:#D9C9EE;
+    --ink:#5A5060; --ink-soft:#9A93A3;
+    --paper:#FDF8EF; --card:#FFFDF8;
+    --line:#EDE4D8; --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  html{font-size:130%;}
+  body{
+    font-family:'Sarabun',sans-serif; background:var(--paper); color:var(--ink);
+    -webkit-font-smoothing:antialiased; padding-bottom:40px; min-height:100vh;
+  }
+  h1,h2,h3,.display{font-family:'Kanit',sans-serif;}
+  .lang-en .th{display:none;}
+  .lang-th .en{display:none;}
+
+  header.top{position:sticky; top:0; z-index:40; background:var(--paper); border-bottom:1px solid var(--line); padding:12px 14px 8px;}
+  .top-row{display:flex; align-items:center; justify-content:space-between; gap:8px;}
+  .brand{font-family:'Kanit',sans-serif; font-weight:700; font-size:1.26rem; display:flex; align-items:center; gap:8px;}
+  .brand .tokens{font-size:.85rem;}
+  .lang-toggle{display:flex; border:1px solid var(--line); border-radius:999px; overflow:hidden; background:var(--card); font-size:.75rem; flex-shrink:0;}
+  .lang-toggle button{border:none; background:transparent; padding:6px 12px; font-family:'Sarabun',sans-serif; font-weight:600; color:var(--ink-soft); cursor:pointer;}
+  .lang-toggle button.active{background:var(--ink); color:#fff;}
+
+  nav.tabs{display:flex; gap:6px; overflow-x:auto; padding:10px 0 2px; -webkit-overflow-scrolling:touch;}
+  nav.tabs::-webkit-scrollbar{display:none;}
+  .tab-btn{
+    flex:0 0 auto; border:1.5px solid var(--line); background:var(--card); border-radius:999px;
+    padding:8px 14px; font-family:'Sarabun',sans-serif; font-weight:600; font-size:.82rem;
+    color:var(--ink-soft); cursor:pointer; white-space:nowrap; display:flex; align-items:center; gap:6px; transition:all .15s ease;
+  }
+  .tab-btn .dot{width:9px; height:9px; border-radius:50%; display:inline-block;}
+  .tab-btn.active{color:#fff; border-color:transparent;}
+  .tab-btn[data-cat="dashboard"].active,.tab-btn[data-cat="settings"].active{background:var(--ink);}
+  .tab-btn[data-cat="dhamma"].active{background:var(--gold-dark);}
+  .tab-btn[data-cat="intellect"].active{background:var(--silver-dark);}
+  .tab-btn[data-cat="volunteer"].active{background:var(--blue-dark);}
+  .tab-btn[data-cat="housework"].active{background:var(--green-dark);}
+  .tab-btn[data-cat="health"].active{background:var(--red-dark);}
+  .tab-btn[data-cat="other"].active{background:var(--other-dark);}
+
+  main{padding:14px; max-width:640px; margin:0 auto;}
+
+  @media (min-width:768px){
+    header.top{padding:16px 28px 10px;}
+    .brand{font-size:1.5rem;}
+    .lang-toggle button{padding:8px 16px; font-size:.85rem;}
+    .tab-btn{font-size:.95rem; padding:10px 18px;}
+    main{max-width:1200px; padding:20px 28px 40px;}
+    #app{display:grid; grid-template-columns:1fr 1fr; gap:16px; align-items:start;}
+    #app > .grand, #app > .cat-header, #app > .grid-cards, #app > .wide{grid-column:1 / -1;}
+    #app > .panel, #app > .banner{margin-bottom:0;}
+    .grid-cards{grid-template-columns:repeat(3,1fr); gap:14px;}
+    .stat-card{padding:16px;}
+    .stat-card .value{font-size:2rem;}
+    .grand{padding:22px 24px;}
+    .grand .g-num{font-size:2.8rem;}
+    .cat-header{padding:22px 24px;}
+    .panel{padding:18px;}
+    table.hist{font-size:.88rem;}
+    .check-item{padding:12px 14px;}
+    .set-row{grid-template-columns:2fr 1.4fr;}
+  }
+  @media (min-width:1100px){
+    main{max-width:1400px;}
+    #app{grid-template-columns:repeat(3,1fr);}
+    .grid-cards{grid-template-columns:repeat(6,1fr);}
+  }
+
+  .grand{background:linear-gradient(135deg,#FCF4E6,#FBEFEF); color:var(--ink); border:1px solid var(--line); border-radius:var(--radius); padding:16px; margin-bottom:12px;}
+  .grand-main{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap;}
+  .grand .g-num{font-family:'Kanit',sans-serif; font-size:2.2rem; font-weight:700; line-height:1;}
+  .grand .g-lbl{font-size:.72rem; color:var(--ink-soft);}
+  .grand-rows{display:flex; gap:14px; margin-top:12px; padding-top:10px; flex-wrap:wrap; border-top:1px solid rgba(90,80,96,.14); font-size:.72rem;}
+  .grand-rows div{display:flex; flex-direction:column; gap:2px; color:var(--ink-soft);}
+  .grand-rows b{font-family:'Kanit',sans-serif; font-size:1rem; font-weight:600; color:var(--ink);}
+  .grand-note{margin:10px 0 0; font-size:.68rem; color:var(--ink-soft); line-height:1.4;}
+
+  .banner{
+    margin-bottom:12px; padding:10px 14px; border-radius:12px; font-size:.82rem; line-height:1.45;
+    background:var(--green-bg); border-left:4px solid var(--green); color:var(--ink);
+  }
+  .banner.warn{background:var(--red-bg); border-left-color:var(--red);}
+
+  .grid-cards{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:16px;}
+  .stat-card{border-radius:var(--radius); padding:13px; color:#fff; position:relative; overflow:hidden; display:flex; flex-direction:column; gap:8px; cursor:pointer; border:none; text-align:left; font-family:'Sarabun',sans-serif;}
+  .stat-card .sc-top{display:flex; align-items:center; gap:6px;}
+  .stat-card .icon{font-size:1.26rem; line-height:1;}
+  .stat-card .label{font-size:.91rem; opacity:.95; font-weight:700; line-height:1.2;}
+  .stat-card .sc-main{display:flex; align-items:baseline; gap:5px; flex-wrap:wrap;}
+  .stat-card .value{font-family:'Kanit',sans-serif; font-size:1.7rem; font-weight:700; line-height:1;}
+  .stat-card .value-lbl{font-size:.65rem; opacity:.85;}
+  .stat-card .sc-rows{display:flex; flex-direction:column; gap:2px; font-size:.68rem; border-top:1px solid rgba(0,0,0,.09); padding-top:6px;}
+  .stat-card .sc-row{display:flex; justify-content:space-between; gap:6px; opacity:.9;}
+  .stat-card .sc-row b{font-weight:700;}
+  .stat-card.gold{background:var(--gold-soft); color:var(--gold-dark);}
+  .stat-card.silver{background:var(--silver-soft); color:var(--silver-dark);}
+  .stat-card.blue{background:var(--blue-soft); color:var(--blue-dark);}
+  .stat-card.green{background:var(--green-soft); color:var(--green-dark);}
+  .stat-card.red{background:var(--red-soft); color:var(--red-dark);}
+  .stat-card.other{background:var(--other-soft); color:var(--other-dark);}
+
+  .panel{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:14px; margin-bottom:14px;}
+  .panel h3{margin:0 0 8px; font-size:1.14rem;}
+  .muted{color:var(--ink-soft); font-size:.82rem;}
+
+  .cat-header{border-radius:var(--radius); padding:16px; color:#fff; margin-bottom:14px;}
+  .cat-header.gold{background:var(--gold-head); color:var(--gold-dark);}
+  .cat-header.silver{background:var(--silver-head); color:var(--silver-dark);}
+  .cat-header.blue{background:var(--blue-head); color:var(--blue-dark);}
+  .cat-header.green{background:var(--green-head); color:var(--green-dark);}
+  .cat-header.red{background:var(--red-head); color:var(--red-dark);}
+  .cat-header.other{background:var(--other-head); color:var(--other-dark);}
+  .cat-header .title{font-family:'Kanit',sans-serif; font-weight:700; font-size:1.38rem; display:flex; align-items:center; gap:8px;}
+  .cat-header .reward{font-size:.78rem; opacity:.9; margin-top:6px; line-height:1.4;}
+  .cat-header .totals{display:flex; gap:18px; margin-top:12px; flex-wrap:wrap;}
+  .cat-header .totals .t .num{font-family:'Kanit',sans-serif; font-size:1.5rem; font-weight:700;}
+  .cat-header .totals .t .lbl{font-size:.7rem; opacity:.85;}
+
+  label{display:block; font-size:.78rem; font-weight:600; color:var(--ink-soft); margin:10px 0 4px;}
+  select, input[type=number], input[type=text], input[type=date]{
+    width:100%; padding:10px 12px; border:1.5px solid var(--line); border-radius:10px;
+    font-family:'Sarabun',sans-serif; font-size:.92rem; background:var(--card); color:var(--ink);
+  }
+  input:disabled{opacity:.45;}
+  select:focus, input:focus{outline:2px solid var(--ink); outline-offset:1px;}
+  .row2{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
+  .bonus-row{display:flex; align-items:center; gap:8px; margin-top:10px; font-size:.85rem;}
+  .bonus-row input{width:auto;}
+  .hint{margin:10px 0 0; padding:9px 12px; background:var(--other-bg); border-left:3px solid var(--other); border-radius:8px; font-size:.8rem; line-height:1.5; color:var(--ink);}
+  optgroup{font-family:'Sarabun',sans-serif; font-weight:700; color:var(--ink-soft);}
+  optgroup option{font-weight:400; color:var(--ink);}
+  .points-preview{margin-top:12px; padding:10px 12px; background:var(--paper); border-radius:10px; font-size:.85rem; display:flex; justify-content:space-between; align-items:center;}
+  .points-preview .num{font-family:'Kanit',sans-serif; font-weight:700; font-size:1.2rem;}
+
+  button.primary{width:100%; margin-top:14px; padding:12px; border:none; border-radius:12px; color:#fff; font-family:'Sarabun',sans-serif; font-weight:700; font-size:.95rem; cursor:pointer;}
+  button.primary:disabled{opacity:.4; cursor:not-allowed;}
+  .gold-btn{background:var(--gold-dark);} .silver-btn{background:var(--silver-dark);}
+  .blue-btn{background:var(--blue-dark);} .green-btn{background:var(--green-dark);}
+  .red-btn{background:var(--red-dark);} .other-btn{background:var(--other-dark);} .ink-btn{background:var(--ink);}
+  button.secondary{
+    width:100%; margin-top:12px; padding:11px; border:1.5px solid var(--line); border-radius:12px; background:var(--card);
+    font-family:'Sarabun',sans-serif; font-weight:600; font-size:.9rem; color:var(--ink); cursor:pointer;
+  }
+
+  .check-group{margin-bottom:14px;}
+  .check-group h4{font-family:'Kanit',sans-serif; font-size:1.02rem; margin:0 0 8px; color:var(--green-dark);}
+  .check-item{display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; margin-bottom:6px; background:var(--card);}
+  .check-item .txt{font-size:.85rem;}
+  .check-item .pts{font-size:.72rem; color:var(--ink-soft);}
+  .check-item .ci-main{flex:1; min-width:0;}
+  .check-item.done-today{border-color:var(--green); background:var(--green-bg);}
+  .today-badge{display:inline-block; margin-left:6px; background:var(--green); color:#fff; font-size:.68rem; font-weight:700; padding:1px 7px; border-radius:999px; white-space:nowrap;}
+  .panel-head{display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px;}
+  .reset-btn{border:1px solid var(--line); background:var(--card); color:var(--ink-soft); cursor:pointer; font-family:'Sarabun',sans-serif; font-size:.72rem; font-weight:600; padding:5px 10px; border-radius:8px; white-space:nowrap; flex-shrink:0;}
+  .check-item .done-btn{border:none; background:var(--green-bg); color:var(--green-dark); font-weight:700; padding:8px 12px; border-radius:8px; font-size:.8rem; cursor:pointer; flex-shrink:0;}
+  .check-item .done-btn:active{transform:scale(.96);}
+  .qty-box{display:flex; align-items:center; gap:3px; flex-shrink:0;}
+  .qty-step{border:1px solid var(--line); background:var(--card); color:var(--ink); width:34px; height:36px; border-radius:7px; font-size:1.1rem; line-height:1; cursor:pointer; padding:0;}
+  .qty-input{width:46px !important; text-align:center; padding:7px 2px !important; font-size:.85rem !important; border-radius:7px !important; -moz-appearance:textfield;}
+  .qty-input::-webkit-outer-spin-button,.qty-input::-webkit-inner-spin-button{-webkit-appearance:none; margin:0;}
+
+  table.hist{width:100%; border-collapse:collapse; font-size:.8rem; margin-top:4px;}
+  table.hist th{text-align:left; font-size:.7rem; color:var(--ink-soft); padding:6px 4px; border-bottom:1px solid var(--line);}
+  table.hist td{padding:8px 4px; border-bottom:1px solid var(--line); vertical-align:top;}
+  table.hist td.pts{font-weight:700; white-space:nowrap; text-align:right;}
+  table.hist td.pts.neg{color:var(--red-dark);}
+  .del-btn{border:none; background:none; color:var(--ink-soft); cursor:pointer; font-size:1rem; padding:2px 6px;}
+  .empty-state{text-align:center; padding:24px 10px; color:var(--ink-soft); font-size:.85rem;}
+
+  .tool-row{display:flex; gap:8px; margin-top:10px; flex-wrap:wrap;}
+  .tool-btn{flex:1; min-width:130px; padding:10px; border-radius:10px; border:1.5px solid var(--line); background:var(--card); font-family:'Sarabun',sans-serif; font-size:.78rem; font-weight:600; color:var(--ink); cursor:pointer; text-align:center; display:block; margin:0;}
+  .tool-btn input[type=file]{display:none;}
+  .tool-btn.danger{color:var(--red-dark); border-color:var(--red-soft);}
+
+  /* Upload dialog */
+  .modal-bg{position:fixed; inset:0; background:rgba(60,50,70,.38); display:flex; align-items:center; justify-content:center; z-index:100; padding:16px;}
+  .modal{background:var(--card); border-radius:18px; padding:18px; width:100%; max-width:460px; max-height:92vh; overflow:auto; box-shadow:0 10px 40px rgba(0,0,0,.2);}
+  .modal h3{margin:0 0 4px; font-size:1.15rem;}
+  .stat-lines{margin:12px 0 4px;}
+  .stat-lines div{display:flex; justify-content:space-between; gap:10px; padding:7px 0; border-bottom:1px dashed var(--line); font-size:.86rem;}
+  .stat-lines b{font-family:'Kanit',sans-serif;}
+  .opt-desc{margin:6px 2px 0; font-size:.74rem; color:var(--ink-soft); line-height:1.45;}
+
+  /* Settings */
+  .set-help{font-size:.78rem; color:var(--ink-soft); margin:4px 0 10px; line-height:1.5;}
+  .set-row{display:grid; gap:6px; padding:8px; border:1px solid var(--line); border-radius:10px; margin-bottom:8px; background:var(--paper);}
+  .set-row .two{display:grid; grid-template-columns:1fr 1fr; gap:6px;}
+  .set-row .three{display:grid; grid-template-columns:1fr 90px 40px; gap:6px; align-items:center;}
+  .set-row input,.set-row select{padding:7px 9px; font-size:.84rem; border-radius:8px;}
+  .set-row .tag{font-size:.68rem; color:var(--ink-soft); grid-column:1/-1;}
+  .set-add{border:1.5px dashed var(--other); background:var(--other-bg);}
+  .set-group-title{font-family:'Kanit',sans-serif; font-size:1rem; margin:16px 0 8px; color:var(--green-dark);}
+  .chk{display:flex; align-items:center; gap:6px; font-size:.78rem; color:var(--ink-soft); grid-column:1/-1;}
+  .chk input{width:auto;}
+
+  /* Google Sheet sync */
+  .top-right{display:flex; align-items:center; gap:6px; flex-shrink:0;}
+  .sync-pill{
+    border:1px solid var(--line); background:var(--card); border-radius:999px; padding:5px 10px;
+    font-size:.72rem; font-weight:700; cursor:pointer; font-family:'Sarabun',sans-serif; color:var(--ink); white-space:nowrap;
+  }
+  .sync-pill.ok{border-color:var(--green); background:var(--green-bg); color:var(--green-dark);}
+  .sync-pill.busy{border-color:var(--blue); background:var(--blue-bg); color:var(--blue-dark);}
+  .sync-pill.err{border-color:var(--red); background:var(--red-bg); color:var(--red-dark);}
+  .steps{margin:8px 0 0; padding-left:1.3em; font-size:.84rem; line-height:1.6;}
+  .steps li{margin-bottom:8px;}
+  .steps b{color:var(--ink);}
+  .steps .menu{background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:0 5px; font-weight:600; white-space:nowrap;}
+  .codebox{width:100%; height:130px; font-family:ui-monospace,Menlo,monospace; font-size:.62rem; border:1.5px solid var(--line); border-radius:10px; padding:8px; background:var(--paper); color:var(--ink); margin-top:6px;}
+  .sync-status{padding:10px 12px; border-radius:10px; background:var(--paper); font-size:.84rem; line-height:1.6; margin-top:6px;}
+
+  footer{text-align:center; padding:20px 10px 4px; color:var(--ink-soft); font-size:.72rem;}
+</style>
+</head>
+<body class="lang-en">
+
+<header class="top">
+  <div class="top-row">
+    <div class="brand"><span class="tokens">🧘🏻‍♀️🏡📝🥗🙏🏻</span>
+      <span class="en">Activity → Opportunity</span><span class="th">เปลี่ยนกิจกรรมเป็นโอกาส</span>
+    </div>
+    <div class="top-right">
+      <button id="sync-pill" class="sync-pill" style="display:none" onclick="syncNow(true)">☁️</button>
+      <div class="lang-toggle">
+        <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button id="btn-th" onclick="setLang('th')">ไทย</button>
+      </div>
+    </div>
+  </div>
+  <nav class="tabs" id="tabbar"></nav>
+</header>
+
+<main id="app"></main>
+
+<footer>
+  <span class="en">Saved automatically in this browser. Download a full CSV backup about once a week.</span>
+  <span class="th">บันทึกอัตโนมัติในเบราว์เซอร์นี้แล้ว — ดาวน์โหลด CSV สำรองทั้งหมดสัปดาห์ละครั้งนะคะ</span>
+</footer>
+
+<script>
+/* ============== DEFAULT DATA MODEL ============== */
+const DEFAULT_CATS = {
+  dashboard:{key:'dashboard', color:'ink', icon:'🏠', nameEN:'Overview', nameTH:'ภาพรวม'},
+  dhamma:{
+    key:'dhamma', color:'gold', icon:'🧘🏻‍♀️', nameEN:'Dharma Practice', nameTH:'ปฏิบัติธรรม',
+    rewardEN:'Points redeem only for Dharma course fees / retreat courses.',
+    rewardTH:'แต้มแลกได้เฉพาะค่าคอร์สธรรมะ/คอร์สปฏิบัติธรรมเท่านั้น',
+    activities:[
+      {id:'meditate', nameEN:'Meditation', nameTH:'ทำสมาธิ', unit:'min', rate:1.5},
+      {id:'dhammaclass', nameEN:'Dharma class / listen to talk', nameTH:'เรียนธรรมะ/ฟังเทศน์', unit:'min', rate:1},
+      {id:'chant_thai', nameEN:'Thai-style chanting', nameTH:'สวดมนต์เถรวาทไทย', unit:'min', rate:1},
+      {id:'chant_tibet_time', nameEN:'Tibetan chanting (by time)', nameTH:'สวดมนต์ทิเบต (คิดตามเวลา)', unit:'min', rate:1.5},
+      {id:'chant_tibet_round', nameEN:'Tibetan chanting (100 rounds / 1 mala)', nameTH:'สวดมนต์ทิเบต (100 จบ/1 สายประคำ)', unit:'count', rate:5},
+      {id:'ngondro', nameEN:'Ngöndro prostrations', nameTH:'งอนโดรกราบ', unit:'min', rate:1.5},
+      {id:'shortchant_night', nameEN:'Short chant before bed', nameTH:'สวดบทสั้นก่อนนอน', unit:'count', rate:5},
+      {id:'precept5', nameEN:'5 Precepts kept all day', nameTH:'ศีล 5 รักษาครบตลอดวัน', unit:'count', rate:20},
+      {id:'precept5_broken', nameEN:'Precept broken (deduction)', nameTH:'ศีลขาด (หักแต้ม)', unit:'count', rate:-2},
+      {id:'precept8', nameEN:'8 Precepts kept all day', nameTH:'ศีล 8 รักษาครบตลอดวัน', unit:'count', rate:40},
+      {id:'mindful_meal', nameEN:'Mindful before each meal', nameTH:'ฝึกสติก่อนทานอาหาร', unit:'count', rate:3},
+      {id:'mindful_chew', nameEN:'Mindful chewing (no phone/TV)', nameTH:'ฝึกสติเคี้ยวละเอียดรู้รส', unit:'count', rate:5},
+      {id:'mindful_toilet', nameEN:'Contemplation before toilet', nameTH:'พิจารณาสังขารก่อนเข้าห้องน้ำ', unit:'count', rate:5},
+      {id:'mindful_wake', nameEN:'Mindfulness right after waking', nameTH:'สติแรกหลังตื่นนอน', unit:'count', rate:5},
+      {id:'mindful_night', nameEN:'Review good deeds before sleep', nameTH:'ทบทวนความดี+แผ่เมตตาก่อนนอน', unit:'count', rate:5},
+      {id:'dreamyoga', nameEN:'Dream Yoga practice', nameTH:'ฝึกดรีมโยคะ', unit:'count', rate:2},
+      {id:'redlight', nameEN:'Mindfulness at red light/traffic', nameTH:'สติไฟแดง', unit:'count', rate:3},
+      {id:'aware_minor', nameEN:'Caught minor mental proliferation', nameTH:'รู้ทันจิตปรุงแต่งระดับย่อย', unit:'count', rate:5},
+      {id:'aware_major', nameEN:'Stopped major anger/reactivity', nameTH:'หักดิบจิตปรุงแต่งขั้นสุด', unit:'count', rate:20},
+      {id:'recollection', nameEN:'Recollection (death/Buddha, etc.)', nameTH:'กำหนดสติ (มรณานุสติ/พุทธานุสติ)', unit:'count', rate:10},
+      {id:'dedication', nameEN:'Dedicate merit (Yad Nam)', nameTH:'หยาดน้ำ', unit:'count', rate:5},
+      {id:'emergency_calm', nameEN:'Emergency: calmed within 1 min', nameTH:'เควสฉุกเฉิน: ระงับอารมณ์ทันควัน', unit:'count', rate:5},
+      {id:'emergency_master', nameEN:'Emergency: withstood major provocation', nameTH:'เควสฉุกเฉิน: มหาโหดสยบมาร', unit:'count', rate:30},
+    ]
+  },
+  intellect:{
+    key:'intellect', color:'silver', icon:'📝', nameEN:'Intellect & Career', nameTH:'สติปัญญา',
+    rewardEN:'Points redeem for mindful series time, courses, IT tools. Cannot mix with Health/Housework points.',
+    rewardTH:'แลกดูซีรีส์ตั้งใจ/คอร์สพรีเมียม/อุปกรณ์ไอที ห้ามผสมกับแต้มสุขภาพ/งานบ้านเด็ดขาด',
+    activities:[
+      {id:'work_normal', nameEN:'Regular workday', nameTH:'งานประจำวันปกติ', unit:'count', rate:100,
+        bonus:{labelEN:'Solved a hard problem (+50)', labelTH:'แก้ปัญหายากสำเร็จ (+50)', points:50}},
+      {id:'work_special', nameEN:'Special day (sign-in only)', nameTH:'งานประจำวันพิเศษ (เซ็นชื่ออย่างเดียว)', unit:'count', rate:50},
+      {id:'ai_webapp', nameEN:'Talking with AI / building webapp', nameTH:'คุยกับ AI/ทำเว็บแอพ', unit:'min', rate:1,
+        needsName:{enEN:'What were you working on?', enTH:'ทำเรื่องอะไร', phEN:'e.g. points tracker app', phTH:'เช่น แอพสะสมแต้ม'},
+        bonus:{labelEN:'Breakthrough idea (+50)', labelTH:'ไอเดียตกผลึก/ปรับสูตรเสร็จ (+50)', points:50}},
+      {id:'newskill', nameEN:'New course / skill', nameTH:'ลงคอร์ส/ทักษะใหม่', unit:'min', rate:2,
+        needsName:{enEN:'Course or skill name', enTH:'ชื่อคอร์ส/ทักษะที่เรียน', phEN:'e.g. Solar cell installation', phTH:'เช่น คอร์สโซลาร์เซลล์'},
+        bonus:{labelEN:'Finished chapter/program (+100)', labelTH:'เรียนจบบท/ลงโปรแกรมสำเร็จ (+100)', points:100}},
+      {id:'music_learn', nameEN:'Music lesson', nameTH:'เรียนดนตรี', unit:'min', rate:0.5,
+        needsName:{enEN:'Instrument / piece', enTH:'เครื่องดนตรี/เพลงที่เรียน', phEN:'e.g. piano — Für Elise', phTH:'เช่น เปียโน — Für Elise'}},
+      {id:'music_practice', nameEN:'Music practice', nameTH:'ซ้อมดนตรี', unit:'hour', rate:20,
+        needsName:{enEN:'Instrument / piece', enTH:'เครื่องดนตรี/เพลงที่ซ้อม', phEN:'e.g. piano — scales', phTH:'เช่น เปียโน — สเกล'}},
+    ]
+  },
+  volunteer:{
+    key:'volunteer', color:'blue', icon:'🙏🏻❤️', nameEN:'Volunteer & Service', nameTH:'งานอาสา',
+    rewardEN:'1 point = 1 baht travel budget. Also redeemable for Dharma courses.',
+    rewardTH:'1 แต้ม = 1 บาทใช้เที่ยว หรือแลกซื้อคอร์สปฏิบัติธรรมได้',
+    activities:[
+      {id:'volwork', nameEN:'Volunteer work', nameTH:'งานอาสา', unit:'min', rate:1},
+      {id:'voltravel', nameEN:'Travel to/for volunteer work', nameTH:'เดินทางไปงานอาสา', unit:'min', rate:0.5},
+      {id:'volexpense', nameEN:'Expenses paid for others / donation', nameTH:'ค่าใช้จ่ายจ่ายแทนคนอื่น/บริจาค', unit:'baht', rate:1},
+      {id:'volpride', nameEN:'Pride points (custom)', nameTH:'คะแนนภูมิใจ (กรอกเอง)', unit:'custom', rate:1},
+    ]
+  },
+  housework:{
+    key:'housework', color:'green', icon:'🏡', nameEN:'Housework', nameTH:'งานบ้าน',
+    rewardEN:'Points redeem for things you want / indulgences.',
+    rewardTH:'แลกเป็นเงินรางวัลสำหรับของที่อยากได้',
+    checklist:{
+      daily:{nameEN:'Daily', nameTH:'รายวัน', items:[
+        {id:'makebed', nameEN:'Make the bed', nameTH:'เก็บที่นอน', points:5},
+        {id:'litter', nameEN:'Clear cat litter', nameTH:'เคลียร์ทรายแมว', points:5},
+        {id:'catbowl', nameEN:'Wash cat bowl', nameTH:'ล้างชามแมว', points:5},
+        {id:'catwater', nameEN:'Refill cat water', nameTH:'เติมน้ำแมว', points:3},
+        {id:'dishes', nameEN:'Wash dishes (same day)', nameTH:'ล้างจาน (ห้ามดองข้ามคืน)', points:10},
+        {id:'trash', nameEN:'Take out trash', nameTH:'มัดถุงขยะไปทิ้ง', points:5, perUnit:'bag'},
+        {id:'counter', nameEN:'Wipe counter / dining table', nameTH:'เช็ดเคาน์เตอร์ครัว/โต๊ะกินข้าว', points:5},
+        {id:'sweep', nameEN:'Sweep / vacuum', nameTH:'กวาดบ้านหรือดูดฝุ่น', points:10, perUnit:'room'},
+        {id:'water_plants', nameEN:'Water plants', nameTH:'รดน้ำต้นไม้', points:5},
+      ]},
+      weekly:{nameEN:'Weekly', nameTH:'รายสัปดาห์', items:[
+        {id:'laundry', nameEN:'Wash & dry laundry', nameTH:'ซักผ้า+ตากผ้าสำเร็จ', points:20, perUnit:'round'},
+        {id:'fold', nameEN:'Fold & put away laundry', nameTH:'พับผ้า+เก็บเข้าตู้เรียบร้อย', points:20, perUnit:'round'},
+        {id:'bathroom', nameEN:'Scrub bathroom', nameTH:'ขัดห้องน้ำ (ส้วม/อ่าง/พื้น)', points:40, perUnit:'room'},
+        {id:'sheets', nameEN:'Change bedsheets + pillowcase', nameTH:'เปลี่ยนผ้าปูที่นอน+ปลอกหมอน', points:30, perUnit:'room'},
+        {id:'dust', nameEN:'Dust shelves / desk', nameTH:'เช็ดฝุ่นชั้นวาง/โต๊ะทำงาน', points:10, perUnit:'shelf'},
+        {id:'binbag', nameEN:'Change small bin bags', nameTH:'เปลี่ยนถุงขยะย่อย', points:5, perUnit:'room'},
+      ]},
+      biweekly:{nameEN:'Every 15 days', nameTH:'ราย 15 วัน', items:[
+        {id:'windows', nameEN:'Clean windows / sliding doors', nameTH:'เช็ดกระจกหน้าต่าง/ประตูบานเลื่อน', points:30, perUnit:'room'},
+        {id:'moppro', nameEN:'Mop with disinfectant', nameTH:'ถูพื้นแบบลงน้ำยาฆ่าเชื้อ', points:40, perUnit:'room'},
+        {id:'ozone', nameEN:'Run ozone machine 30 min', nameTH:'เปิดเครื่องโอโซน 30 นาที', points:10, perUnit:'room'},
+        {id:'fridge', nameEN:'Clear fridge (expired/stains)', nameTH:'เคลียร์ตู้เย็น (ของหมดอายุ/เช็ดคราบ)', points:40},
+        {id:'bigwash', nameEN:'Wash blankets / large towels', nameTH:'ซักผ้าห่มผืนใหญ่/ผ้าเช็ดตัว/เช็ดเท้า', points:30},
+        {id:'pest', nameEN:'Pest spray corners', nameTH:'ฉีดสเปรย์ป้องกันปลวก/แมลง', points:20, perUnit:'room'},
+      ]},
+      monthly:{nameEN:'Monthly', nameTH:'รายเดือน', items:[
+        {id:'acfilter', nameEN:'Clean AC filter', nameTH:'ถอดฟิลเตอร์แอร์มาล้างขัดฝุ่น', points:30, perUnit:'unit'},
+        {id:'cabinet', nameEN:'Wipe cabinet fronts / behind fridge', nameTH:'เช็ดหน้าบานตู้กับข้าว/หลังตู้เย็น', points:40},
+        {id:'washer', nameEN:'Clean washing machine drum', nameTH:'ล้างถังเครื่องซักผ้า', points:20},
+        {id:'cobweb', nameEN:'Clear cobwebs (ceiling / high corners)', nameTH:'ปัดหยากไย่บนเพดาน/มุมห้องสูงๆ', points:30, perUnit:'room'},
+        {id:'organize', nameEN:'Organize drawer / shelf', nameTH:'จัดระเบียบลิ้นชัก/ชั้นวางของ', points:40, perUnit:'shelf'},
+      ]},
+    }
+  },
+  health:{
+    key:'health', color:'red', icon:'🥗', nameEN:'Health', nameTH:'สุขภาพ',
+    rewardEN:'Points redeem for mindful series time or food-budget discount.',
+    rewardTH:'แลกดูซีรีส์ตั้งใจหรือลดค่าอาหาร',
+    activities:[
+      {id:'meds', nameEN:'💊 Took medicine on time', nameTH:'💊 กินยาตรงเวลา', unit:'meal', rate:20},
+      {id:'vitamin', nameEN:'💊 Took supplements', nameTH:'💊 กินวิตามินเสริม', unit:'count', rate:5},
+      {id:'dtx', nameEN:'🩸 Blood sugar test (DTX)', nameTH:'🩸 เจาะเลือดวัดน้ำตาล', unit:'count', rate:20},
+      {id:'bp', nameEN:'🩺 Blood pressure check', nameTH:'🩺 วัดความดัน', unit:'count', rate:10},
+      {id:'fasting_ok', nameEN:'✅ Fasting sugar in target range', nameTH:'✅ น้ำตาลอดอาหารอยู่ในเกณฑ์', unit:'count', rate:20},
+      {id:'postmeal_ok', nameEN:'✅ Post-meal sugar in target range', nameTH:'✅ น้ำตาลหลังอาหารอยู่ในเกณฑ์', unit:'count', rate:20},
+      {id:'hba1c', nameEN:'📈 HbA1c dropped 0.5% (big bonus)', nameTH:'📈 ค่าน้ำตาลสะสม HbA1c ลดลง 0.5% (โบนัสใหญ่)', unit:'count', rate:100},
+      {id:'nosugar', nameEN:'🚫 Zero sugar/sweets all day', nameTH:'🚫 เลี่ยงหวาน/น้ำตาล 0% ตลอดวัน', unit:'count', rate:20},
+      {id:'veggies', nameEN:'🥗 Ate leafy greens', nameTH:'🥗 กินผักใบเขียว', unit:'meal', rate:20},
+      {id:'lowfat', nameEN:'🫒 Low-fat / no-oil meal', nameTH:'🫒 มื้อลดไขมัน/ไม่มีน้ำมัน', unit:'meal', rate:10},
+      {id:'nojunk', nameEN:'🙅 No fried / oily food', nameTH:'🙅 งดของทอด/ของมัน', unit:'count', rate:10},
+      {id:'lowsalt', nameEN:'🧂 Reduced salt in a meal', nameTH:'🧂 ลดเกลือ/ลดเค็มในมื้ออาหาร', unit:'meal', rate:2},
+      {id:'water', nameEN:'💧 Drank plain water', nameTH:'💧 ดื่มน้ำเปล่า', unit:'count', rate:1},
+      {id:'if', nameEN:'⏳ Intermittent fasting on schedule', nameTH:'⏳ ทำ IF สำเร็จตามเวลา', unit:'count', rate:5},
+      {id:'walk', nameEN:'🚶 Walk after meal', nameTH:'🚶 เดินหลังอาหาร', unit:'min', rate:1},
+      {id:'exercise', nameEN:'🏃 Moderate exercise (brisk walk/bike/weights)', nameTH:'🏃 ออกกำลังกายปานกลาง (เดินเร็ว/ปั่นจักรยาน/เวท)', unit:'min', rate:2},
+      {id:'yoga', nameEN:'🧘 Yoga / stretching', nameTH:'🧘 โยคะ/ยืดเหยียดกล้ามเนื้อ', unit:'min', rate:0.5},
+      {id:'sleeptime', nameEN:'🛌 In bed by 22:00', nameTH:'🛌 เข้านอน 4 ทุ่มตรงเวลา', unit:'count', rate:10},
+      {id:'sleep6h', nameEN:'😴 Slept at least 6 hours', nameTH:'😴 นอนหลับครบ 6 ชั่วโมง', unit:'count', rate:10},
+      {id:'brush', nameEN:'🦷 Brushed teeth', nameTH:'🦷 แปรงฟัน', unit:'count', rate:5},
+      {id:'bath', nameEN:'🚿 Bathed', nameTH:'🚿 อาบน้ำ', unit:'count', rate:5},
+      {id:'sunscreen', nameEN:'☀️ Applied sunscreen', nameTH:'☀️ ทาครีมกันแดด', unit:'count', rate:5},
+      {id:'hairwash', nameEN:'🧼 Washed & dried hair', nameTH:'🧼 สระผมและเป่าแห้ง', unit:'count', rate:10},
+      {id:'nailhand', nameEN:'💅 Trimmed fingernails', nameTH:'💅 ตัดเล็บมือ', unit:'count', rate:5},
+      {id:'nailfoot', nameEN:'🦶 Trimmed toenails', nameTH:'🦶 ตัดเล็บเท้า', unit:'count', rate:5},
+    ]
+  },
+  other:{
+    key:'other', color:'other', icon:'💜', nameEN:'Other', nameTH:'อื่นๆ',
+    rewardEN:'A home for points that do not belong to any card — and for balances carried over from your older apps.',
+    rewardTH:'ที่เก็บแต้มที่ไม่เข้าหมวดไหน และแต้มยกมาจากเว็บแอพเก่า',
+    activities:[
+      {id:'other_general', nameEN:'Other activity', nameTH:'กิจกรรมอื่นๆ', unit:'custom', rate:1,
+        needsName:{enEN:'What did you do?', enTH:'ทำอะไร', phEN:'e.g. helped a neighbour', phTH:'เช่น ช่วยเพื่อนบ้าน'}},
+    ]
+  }
+};
+
+/* Always available at the end of every card's list (not editable in Settings) */
+const COMMON_ACTIVITIES = [
+  {id:'other', nameEN:'⋯ Other (enter points)', nameTH:'⋯ อื่นๆ (กรอกแต้มเอง)', unit:'custom', rate:1,
+    needsName:{enEN:'What was it?', enTH:'เรื่องอะไร', phEN:'describe it briefly', phTH:'อธิบายสั้นๆ'}},
+  {id:'carryover', nameEN:'📦 Carried over from old app', nameTH:'📦 แต้มยกมาจากแอพเดิม', unit:'custom', rate:1,
+    needsName:{enEN:'Source / note', enTH:'ยกมาจากไหน', phEN:'e.g. Numbers table, old webapp', phTH:'เช่น ตาราง Numbers, เว็บแอพเก่า'}},
+];
+
+const UNIT_LABEL = {
+  min:{en:'minutes', th:'นาที'}, count:{en:'times', th:'ครั้ง'},
+  baht:{en:'baht', th:'บาท'}, meal:{en:'meals', th:'มื้อ'},
+  hour:{en:'hours', th:'ชั่วโมง'}, custom:{en:'points (enter directly)', th:'แต้ม (กรอกเอง)'}
+};
+const PER_UNIT = {
+  room:{en:'rooms', th:'ห้อง', enOne:'room', thOne:'ห้อง'},
+  shelf:{en:'shelves', th:'ชั้น', enOne:'shelf', thOne:'ชั้น'},
+  bag:{en:'bags', th:'ถุง', enOne:'bag', thOne:'ถุง'},
+  round:{en:'loads', th:'รอบ', enOne:'load', thOne:'รอบ'},
+  unit:{en:'units', th:'เครื่อง', enOne:'unit', thOne:'เครื่อง'},
+};
+
+let CATS = null;
+let entries = [];
+let uid = 1;
+let currentTab = 'dashboard';
+let lang = 'en';
+let lastBackup = null;       // YYYY-MM-DD of last "Download All"
+let configCustom = false;    // true once Settings were changed
+let storageOK = true;
+let setCat = 'dhamma';       // category shown in Settings
+let pendingImport = null;
+
+/* Google Sheet sync state */
+let syncUrl = '';            // the Apps Script web-app link (…/exec)
+let sheetUrl = '';           // link to open the Google Sheet itself
+let tombs = [];              // ids of deleted entries not yet sent to the Sheet
+let configUpdated = 0;       // when Settings were last changed (ms)
+let lastSync = 0;
+let syncState = 'idle';      // idle | busy | ok | err
+let syncError = '';
+let syncing = false, syncAgain = false, syncTimer = null, pendingRender = false;
+
+/* Every entry gets a world-unique id (gid) so phone, iPad and the Sheet agree on it */
+function cyrb53(str){
+  let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
+  for(let i=0;i<str.length;i++){ const ch=str.charCodeAt(i); h1=Math.imul(h1^ch,2654435761); h2=Math.imul(h2^ch,1597334677); }
+  h1 = Math.imul(h1^(h1>>>16),2246822507) ^ Math.imul(h2^(h2>>>13),3266489909);
+  h2 = Math.imul(h2^(h2>>>16),2246822507) ^ Math.imul(h1^(h1>>>13),3266489909);
+  return (4294967296*(2097151&h2)+(h1>>>0)).toString(36);
+}
+function newGid(){ return 'g'+Date.now().toString(36)+Math.random().toString(36).slice(2,8); }
+/* Entries without an id (old data / old CSV) get one worked out from their content,
+   so the same entry imported on two devices ends up with the same id — no doubles. */
+function assignGids(list){
+  const seen = {};
+  list.forEach(e=>{
+    if(e.gid) return;
+    const k = entryKey(e); seen[k] = (seen[k]||0)+1;
+    e.gid = 'h'+cyrb53(k+'#'+seen[k]);
+    if(!e.upd) e.upd = 1;
+  });
+}
+function pushEntry(e){
+  e.id = uid++; e.gid = e.gid || newGid(); e.upd = Date.now();
+  entries.push(e); markDirty();
+}
+function tomb(list){ list.forEach(e=>{ if(e.gid) tombs.push(e.gid); }); markDirty(); }
+function markDirty(){ if(syncUrl) scheduleSync(); }
+function markConfigChanged(){ configCustom = true; configUpdated = Date.now(); markDirty(); }
+
+/* ============== SETTINGS (activities & points) ============== */
+function clone(o){ return JSON.parse(JSON.stringify(o)); }
+function validItems(arr){ return Array.isArray(arr) ? arr.filter(a=>a && a.id && typeof a.nameEN==='string') : null; }
+function applyConfig(cfg){
+  CATS = clone(DEFAULT_CATS);
+  if(!cfg) return;
+  if(cfg.acts) Object.keys(cfg.acts).forEach(k=>{
+    const list = validItems(cfg.acts[k]);
+    if(list && CATS[k] && CATS[k].activities) CATS[k].activities = list;
+  });
+  if(cfg.checklist) Object.keys(cfg.checklist).forEach(g=>{
+    const list = validItems(cfg.checklist[g]);
+    if(list && CATS.housework.checklist[g]) CATS.housework.checklist[g].items = list;
+  });
+}
+function currentConfig(){
+  const acts = {};
+  Object.values(CATS).forEach(c=>{ if(c.activities) acts[c.key] = c.activities; });
+  const checklist = {};
+  Object.entries(CATS.housework.checklist).forEach(([g,v])=>checklist[g]=v.items);
+  return {acts, checklist};
+}
+function allActs(catKey){ return (CATS[catKey].activities||[]).concat(COMMON_ACTIVITIES); }
+
+/* ============== AUTO-SAVE ============== */
+const STORE_KEY = 'activity_to_opportunity_v2';
+function saveAll(){
+  try{
+    localStorage.setItem(STORE_KEY, JSON.stringify({
+      v:2, entries, lang, lastBackup, config: configCustom ? currentConfig() : null,
+      configUpdated, syncUrl, sheetUrl, tombs, lastSync
+    }));
+    storageOK = true;
+  }catch(e){ storageOK = false; }
+}
+function loadAll(){
+  try{
+    const raw = localStorage.getItem(STORE_KEY);
+    if(raw){
+      const d = JSON.parse(raw);
+      entries = Array.isArray(d.entries) ? d.entries : [];
+      lang = d.lang==='th' ? 'th' : 'en';
+      lastBackup = d.lastBackup || null;
+      configUpdated = d.configUpdated || 0;
+      syncUrl = d.syncUrl || ''; sheetUrl = d.sheetUrl || '';
+      tombs = Array.isArray(d.tombs) ? d.tombs : [];
+      lastSync = d.lastSync || 0;
+      if(d.config){ configCustom = true; applyConfig(d.config); }
+      else applyConfig(null);
+    } else applyConfig(null);
+  }catch(e){ storageOK = false; applyConfig(null); }
+  uid = entries.reduce((m,e)=>Math.max(m, e.id||0), 0) + 1;
+  assignGids(entries);
+}
+
+/* ============== HELPERS ============== */
+function ymd(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function todayStr(){ return ymd(new Date()); }            // local (Thai) date, not UTC
+function nowTimeStr(){ return new Date().toTimeString().slice(0,5); }
+function catEarned(k){ return entries.filter(e=>e.cat===k && e.type!=='redeem').reduce((s,e)=>s+e.points,0); }
+function catRedeemed(k){ return entries.filter(e=>e.cat===k && e.type==='redeem').reduce((s,e)=>s+e.points,0); }
+function catRemaining(k){ return catEarned(k) - catRedeemed(k); }
+function catTodayEarned(k){ const t=todayStr(); return entries.filter(e=>e.cat===k && e.type!=='redeem' && e.date===t).reduce((s,e)=>s+e.points,0); }
+function fmt(n){ return (Math.round(n*100)/100).toLocaleString(); }
+function esc(s){ return String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function T(en,th){ return `<span class="en">${en}</span><span class="th">${th}</span>`; }
+function L(en,th){ return lang==='en'?en:th; }
+
+/* ============== TABS ============== */
+function buildTabs(){
+  const bar = document.getElementById('tabbar');
+  bar.innerHTML = '';
+  const tabs = Object.values(CATS).concat([{key:'settings', icon:'⚙️', nameEN:'Settings', nameTH:'ตั้งค่า'}]);
+  tabs.forEach(c=>{
+    const b = document.createElement('button');
+    b.className = 'tab-btn'+(c.key===currentTab?' active':'');
+    b.dataset.cat = c.key;
+    b.onclick = ()=>{ currentTab=c.key; render(); };
+    const dot = (c.key==='dashboard'||c.key==='settings') ? '' : `<span class="dot" style="background:var(--${c.color})"></span>`;
+    b.innerHTML = dot + `<span>${c.icon} ${T(c.nameEN,c.nameTH)}</span>`;
+    bar.appendChild(b);
+  });
+}
+
+/* ============== MAIN RENDER ============== */
+function render(keepScroll){
+  saveAll();
+  buildTabs();
+  const app = document.getElementById('app');
+  const y = window.scrollY;
+  if(currentTab==='dashboard') app.innerHTML = renderDashboard();
+  else if(currentTab==='settings') app.innerHTML = renderSettings();
+  else if(currentTab==='housework') app.innerHTML = renderHousework();
+  else { app.innerHTML = renderCategory(currentTab); updateCatPreview(currentTab); }
+  window.scrollTo(0, keepScroll ? y : 0);
+  updateSyncPill();
+}
+function goTab(k){ currentTab=k; render(); }
+
+/* ===== Quick carry-over of balances from the old app — all cards in one go, right on the Overview ===== */
+function carriedSoFar(k){ return entries.filter(e=>e.cat===k && e.activityId==='carryover' && e.type!=='redeem').reduce((s,e)=>s+e.points,0); }
+function carryPanel(){
+  const keys = Object.keys(CATS).filter(k=>k!=='dashboard');
+  const anyDone = keys.some(k=>carriedSoFar(k)!==0);
+  const allDone = keys.every(k=>carriedSoFar(k)!==0);
+  const boxes = keys.map(k=>{ const c=CATS[k], done=carriedSoFar(k); return `
+    <div>
+      <label>${c.icon} ${T(c.nameEN,c.nameTH)}${done?` <span class="today-badge" style="background:var(--${c.color}-dark)">✓ ${fmt(done)}</span>`:''}</label>
+      ${done
+        ? `<input type="text" value="${L('Already brought in','ยกมาแล้ว')}" disabled>`
+        : `<input type="number" id="co-${k}" min="0" step="any" placeholder="0" inputmode="decimal">`}
+    </div>`; }).join('');
+  return `
+    <details class="panel" ${anyDone?'':'open'}>
+      <summary style="cursor:pointer;"><h3 style="display:inline;">${T('📦 Bring in points from your old app','📦 ยกแต้มมาจากแอพเก่า')}</h3></summary>
+      <p class="muted">${T(
+        'Type the balance each card had in your old app — leave a box empty to skip it. One tap saves them all. Each card can be brought in only once (✓ shows the amount). Typed it wrong? Delete that 📦 entry in the history below and the box opens again.',
+        'พิมพ์แต้มคงเหลือของแต่ละหมวดจากแอพเก่า ช่องไหนไม่มีก็เว้นว่างไว้ กดปุ่มเดียวบันทึกครบทุกหมวด แต่ละหมวดยกมาได้ครั้งเดียว (มี ✓ บอกยอด) ถ้ากรอกผิด ให้ลบรายการ 📦 ในประวัติด้านล่าง ช่องนั้นจะกลับมากรอกใหม่ได้')}</p>
+      <div class="row2">${boxes}</div>
+      <div class="row2">
+        <div><label>${T('Balance as of','ยอด ณ วันที่')}</label><input type="date" id="co-date" value="${todayStr()}"></div>
+        <div><label>${T('From (optional)','มาจาก (ถ้ามี)')}</label><input type="text" id="co-src" placeholder="${L('e.g. old webapp','เช่น เว็บแอพเก่า')}"></div>
+      </div>
+      <button class="primary ink-btn" onclick="saveCarryOver()" ${allDone?'disabled':''}>${T('📦 Save carried-over points','📦 บันทึกแต้มยกมา')}</button>
+    </details>`;
+}
+async function saveCarryOver(){
+  const keys = Object.keys(CATS).filter(k=>k!=='dashboard');
+  const date = document.getElementById('co-date').value || todayStr();
+  const src = document.getElementById('co-src').value.trim() || L('old app','แอพเก่า');
+  const items = keys.filter(k=>carriedSoFar(k)===0 && document.getElementById('co-'+k))
+    .map(k=>({k, pts:parseFloat(document.getElementById('co-'+k).value)||0})).filter(x=>x.pts>0);
+  if(!items.length){ alert(L('Type points in at least one box.','กรอกแต้มอย่างน้อย 1 ช่องนะคะ')); return; }
+  const list = items.map(x=>`${CATS[x.k].icon} ${L(CATS[x.k].nameEN,CATS[x.k].nameTH)}: +${fmt(x.pts)}`).join('\n');
+  let msg = L(`Add these carried-over points?\n\n${list}`, `บันทึกแต้มยกมาตามนี้ใช่ไหม?\n\n${list}`);
+  if(!await ask(msg)) return;
+  items.forEach(x=>pushEntry({cat:x.k, date, time:nowTimeStr(), type:'earn', activityId:'carryover',
+    nameEN:'📦 Carried over from old app — '+src, nameTH:'📦 แต้มยกมาจากแอพเดิม — '+src,
+    qty:x.pts, unit:'custom', points:x.pts, note:''}));
+  render(true);
+}
+
+function backupBanner(){
+  if(!storageOK) return `<div class="banner warn wide">⚠️ ${T(
+    'This browser is blocking auto-save (private mode?). Your entries will disappear when you close the page — download a CSV before leaving.',
+    'เบราว์เซอร์นี้ไม่ยอมให้บันทึกอัตโนมัติ (อาจเปิดแบบส่วนตัวอยู่) ปิดหน้าแล้วข้อมูลจะหาย — ดาวน์โหลด CSV ก่อนปิดนะคะ')}</div>`;
+  if(entries.length===0) return '';
+  if(syncUrl && syncState!=='err') return `<div class="banner wide">☁️ ${T('Saved to your Google Sheet','บันทึกลง Google Sheet แล้ว')} · <span class="muted">${T('last sync','ซิงก์ล่าสุด')} ${timeAgo(lastSync)}</span></div>`;
+  let days = null;
+  if(lastBackup) days = Math.round((new Date(todayStr()) - new Date(lastBackup)) / 86400000);
+  const warn = days===null || days>=7;
+  const en = days===null ? 'No full backup yet' : days===0 ? 'Last full backup: today ✓' : `Last full backup: ${days} day${days>1?'s':''} ago`;
+  const th = days===null ? 'ยังไม่เคยสำรองข้อมูลทั้งหมด' : days===0 ? 'สำรองข้อมูลล่าสุด: วันนี้ ✓' : `สำรองข้อมูลล่าสุด: ${days} วันก่อน`;
+  return `<div class="banner ${warn?'warn':''} wide">💾 ${T(
+    en + (warn?' — tap “Download All CSV” below to keep a copy.':''),
+    th + (warn?' — กด “ดาวน์โหลดทั้งหมด” ด้านล่างเก็บไว้ได้เลย':''))}</div>`;
+}
+
+function renderDashboard(){
+  const keys = Object.keys(CATS).filter(k=>k!=='dashboard');
+  const sum = f => keys.reduce((s,k)=>s+f(k), 0);
+  const cards = keys.map(k=>{ const c=CATS[k]; return `
+    <button class="stat-card ${c.color}" onclick="goTab('${c.key}')">
+      <div class="sc-top"><span class="icon">${c.icon}</span><span class="label">${T(c.nameEN,c.nameTH)}</span></div>
+      <div class="sc-main"><span class="value">${fmt(catRemaining(k))}</span><span class="value-lbl">${T('points left','แต้มคงเหลือ')}</span></div>
+      <div class="sc-rows">
+        <div class="sc-row">${T('Today','วันนี้')}<b>+${fmt(catTodayEarned(k))}</b></div>
+        <div class="sc-row">${T('Earned','สะสมรวม')}<b>${fmt(catEarned(k))}</b></div>
+        <div class="sc-row">${T('Redeemed','แลกรวม')}<b>−${fmt(catRedeemed(k))}</b></div>
+      </div>
+    </button>`; }).join('');
+
+  return `
+    ${backupBanner()}
+    <div class="grand">
+      <div class="grand-main">
+        <span class="g-num">${fmt(sum(catRemaining))}</span>
+        <span class="g-lbl">${T('points left across all cards','แต้มคงเหลือรวมทุกหมวด')}</span>
+      </div>
+      <div class="grand-rows">
+        <div>${T('Today','วันนี้')}<b>+${fmt(sum(catTodayEarned))}</b></div>
+        <div>${T('Earned','สะสมรวม')}<b>${fmt(sum(catEarned))}</b></div>
+        <div>${T('Redeemed','แลกรวม')}<b>−${fmt(sum(catRedeemed))}</b></div>
+      </div>
+      <p class="grand-note">${T('Silver points stay in their own purse — they can\'t be pooled with Health or Housework.','แต้มสีเงินแยกกระเป๋า ห้ามรวมกับแต้มสุขภาพและงานบ้าน')}</p>
+    </div>
+    <div class="grid-cards">${cards}</div>
+    ${carryPanel()}
+    <div class="panel">
+      <h3>${T('💾 Backup & restore','💾 สำรอง / กู้คืนข้อมูล')}</h3>
+      <p class="muted">${T(
+        'Everything is saved automatically in this browser. Download a CSV now and then as a safety copy, or to move to another device. Uploading always asks first whether to merge or replace — duplicates are skipped.',
+        'ข้อมูลบันทึกอัตโนมัติในเบราว์เซอร์นี้แล้ว ดาวน์โหลด CSV เก็บไว้เป็นระยะเผื่อเครื่องเสียหรือย้ายเครื่อง เวลาอัปโหลดแอปจะถามก่อนเสมอว่าจะรวมหรือแทนที่ และข้ามรายการซ้ำให้เอง')}</p>
+      <div class="tool-row">
+        <button class="tool-btn" onclick="downloadCSV('all')">${T('⬇ Download All CSV','⬇ ดาวน์โหลดทั้งหมด')}</button>
+        <label class="tool-btn">${T('⬆ Upload CSV','⬆ อัปโหลด CSV')}<input type="file" accept=".csv,text/csv" onchange="uploadCSV(event)"></label>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>${T('📜 Recent activity (all cards)','📜 ประวัติล่าสุด (ทุกหมวด)')}</h3>
+      ${renderHistoryTable(entries.slice().reverse().slice(0,15), true)}
+    </div>
+  `;
+}
+
+function renderHistoryTable(list, showCat){
+  if(list.length===0) return `<div class="empty-state">${T('No entries yet.','ยังไม่มีรายการ')}</div>`;
+  const rows = list.map(e=>{
+    const isRedeem = e.type==='redeem';
+    const signed = isRedeem ? -Math.abs(e.points) : e.points;
+    return `
+    <tr>
+      <td>${esc(e.date)}<br><span class="muted">${esc(e.time||'')}</span></td>
+      ${showCat?`<td>${CATS[e.cat]?CATS[e.cat].icon:''}</td>`:''}
+      <td>${isRedeem?'🎁 ':''}${T(esc(e.nameEN),esc(e.nameTH))}${e.note?`<br><span class="muted">${esc(e.note)}</span>`:''}</td>
+      <td class="pts ${signed<0?'neg':''}">${signed>0?'+':''}${fmt(signed)}</td>
+      <td><button class="del-btn" onclick="deleteEntry(${e.id})">✕</button></td>
+    </tr>`;
+  }).join('');
+  return `<table class="hist"><thead><tr><th>${T('When','เมื่อ')}</th>${showCat?'<th></th>':''}<th>${T('Activity','กิจกรรม')}</th><th></th><th></th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+async function deleteEntry(id){
+  const e = entries.find(x=>x.id===id);
+  if(!e) return;
+  const name = lang==='en' ? e.nameEN : e.nameTH;
+  if(!await ask(L(`Delete this entry?\n\n${name} (${fmt(e.points)} pts)`, `ลบรายการนี้ใช่ไหม?\n\n${name} (${fmt(e.points)} แต้ม)`))) return;
+  entries = entries.filter(x=>x.id!==id);
+  tomb([e]);
+  render(true);
+}
+
+/* ============== STANDARD CATEGORY ============== */
+function catHeader(c){
+  const k = c.key;
+  return `
+    <div class="cat-header ${c.color}">
+      <div class="title">${c.icon} ${T(c.nameEN,c.nameTH)}</div>
+      <div class="reward">${T(c.rewardEN,c.rewardTH)}</div>
+      <div class="totals">
+        <div class="t"><div class="num">${fmt(catTodayEarned(k))}</div><div class="lbl">${T('Earned today','ได้วันนี้')}</div></div>
+        <div class="t"><div class="num">${fmt(catEarned(k))}</div><div class="lbl">${T('Total earned','สะสมทั้งหมด')}</div></div>
+        <div class="t"><div class="num">${fmt(catRedeemed(k))}</div><div class="lbl">${T('Redeemed','แลกไปแล้ว')}</div></div>
+        <div class="t"><div class="num">${fmt(catRemaining(k))}</div><div class="lbl">${T('Remaining','คงเหลือ')}</div></div>
+      </div>
+    </div>`;
+}
+function redeemPanel(c, ph){
+  return `
+    <div class="panel">
+      <h3>${T('🎁 Redeem points','🎁 แลกแต้ม')}</h3>
+      <p class="muted">${T(`Available to redeem: <b>${fmt(catRemaining(c.key))}</b> pts`,`แลกได้อีก: <b>${fmt(catRemaining(c.key))}</b> แต้ม`)}</p>
+      <label>${T('Redeemed for (what / why)','แลกเพื่ออะไร')}</label>
+      <input type="text" id="r-desc" placeholder="${esc(ph)}">
+      <div class="row2">
+        <div><label>${T('Points to redeem','จำนวนแต้ม')}</label><input type="number" id="r-points" value="0" min="0" step="any"></div>
+        <div><label>${T('Date','วันที่')}</label><input type="date" id="r-date" value="${todayStr()}"></div>
+      </div>
+      <button class="primary ${c.color}-btn" onclick="redeemEntry('${c.key}')">${T('Redeem','แลกแต้ม')}</button>
+    </div>`;
+}
+function historyPanel(c){
+  const list = entries.filter(e=>e.cat===c.key).slice().reverse();
+  return `
+    <div class="panel">
+      <h3>${T('📜 History','📜 ประวัติ')}</h3>
+      ${renderHistoryTable(list, false)}
+      <div class="tool-row">
+        <button class="tool-btn" onclick="downloadCSV('${c.key}')">${T('⬇ Download this card as CSV','⬇ ดาวน์โหลดเฉพาะหมวดนี้')}</button>
+      </div>
+      <p class="muted" style="margin-top:8px;">${T('To upload a backup, use the Overview tab.','จะอัปโหลดไฟล์สำรอง ไปที่แท็บภาพรวมนะคะ')}</p>
+    </div>`;
+}
+
+function renderCategory(catKey){
+  const c = CATS[catKey];
+  const opt = a=>`<option value="${esc(a.id)}">${esc(a.nameEN)} / ${esc(a.nameTH)}</option>`;
+  const mainOpts = (c.activities||[]).map(opt).join('');
+  const extraOpts = COMMON_ACTIVITIES.map(opt).join('');
+  const opts = mainOpts
+    ? `<optgroup label="${L('Activities','กิจกรรมประจำหมวด')}">${mainOpts}</optgroup><optgroup label="${L('Other / carried over','อื่นๆ / แต้มยกมา')}">${extraOpts}</optgroup>`
+    : extraOpts;
+  return `
+    ${catHeader(c)}
+    <div class="panel">
+      <h3>${T('➕ Log activity','➕ บันทึกกิจกรรม')}</h3>
+      <label>${T('Activity','กิจกรรม')}</label>
+      <select id="f-activity" onchange="updateCatPreview('${catKey}')">${opts}</select>
+      <div class="row2">
+        <div><label id="f-qty-label">${T('Amount','จำนวน')}</label>
+          <input type="number" id="f-qty" value="1" min="0" step="any" oninput="updateCatPreview('${catKey}')"></div>
+        <div><label>${T('Date','วันที่')}</label><input type="date" id="f-date" value="${todayStr()}"></div>
+      </div>
+      <div id="f-name-wrap"></div>
+      <div id="f-bonus-wrap"></div>
+      <label>${T('Note (optional)','หมายเหตุ (ถ้ามี)')}</label>
+      <input type="text" id="f-note">
+      <div class="points-preview">${T('Points for this entry','แต้มที่จะได้')}<span class="num" id="f-preview">0</span></div>
+      <button class="primary ${c.color}-btn" onclick="addEntry('${catKey}')">${T('Add entry','บันทึกแต้ม')}</button>
+    </div>
+    ${redeemPanel(c, L('e.g. 30 min series, course fee...','เช่น ดูซีรีส์ 30 นาที, ค่าคอร์ส...'))}
+    ${historyPanel(c)}
+  `;
+}
+
+function currentActivity(catKey){
+  const id = document.getElementById('f-activity').value;
+  return allActs(catKey).find(a=>a.id===id);
+}
+
+function updateCatPreview(catKey){
+  const a = currentActivity(catKey);
+  if(!a) return;
+  const unit = UNIT_LABEL[a.unit] || UNIT_LABEL.count;
+  document.getElementById('f-qty-label').innerHTML = a.unit==='custom'
+    ? T('Points (type directly)','แต้ม (กรอกตรง)')
+    : T(`Amount (${unit.en})`,`จำนวน (${unit.th})`);
+
+  const nameWrap = document.getElementById('f-name-wrap');
+  const prev = document.getElementById('f-name');
+  const keep = (nameWrap.dataset.actid===a.id && prev) ? prev.value : '';
+  nameWrap.dataset.actid = a.id;
+  const hint = a.id==='carryover'
+    ? `<p class="hint">${T('Enter the balance from your old app or Numbers sheet. Set the date to when you last updated it, then log it once.','ใส่ยอดสะสมจากแอพเดิมหรือตาราง Numbers เลือกวันที่ที่อัปเดตล่าสุด แล้วบันทึกครั้งเดียวพอ')}</p>`
+    : a.id==='other' ? `<p class="hint">${T('For anything not on the list — you decide how many points it\'s worth.','สำหรับสิ่งที่ไม่มีในรายการ กำหนดแต้มเองได้ตามใจ')}</p>` : '';
+  nameWrap.innerHTML = a.needsName ? hint + `
+    <label>${T(esc(a.needsName.enEN),esc(a.needsName.enTH))}</label>
+    <input type="text" id="f-name" value="${esc(keep)}" placeholder="${esc(lang==='en'?a.needsName.phEN:a.needsName.phTH)}">` : '';
+
+  const bonusWrap = document.getElementById('f-bonus-wrap');
+  const wasChecked = document.getElementById('f-bonus') && document.getElementById('f-bonus').checked && bonusWrap.dataset.actid===a.id;
+  bonusWrap.dataset.actid = a.id;
+  bonusWrap.innerHTML = a.bonus ? `
+    <div class="bonus-row">
+      <input type="checkbox" id="f-bonus" ${wasChecked?'checked':''} onchange="updateCatPreview('${catKey}')">
+      <label style="margin:0;" for="f-bonus">${T(esc(a.bonus.labelEN),esc(a.bonus.labelTH))}</label>
+    </div>` : '';
+
+  document.getElementById('f-preview').textContent = (calcPoints(a)>0?'+':'') + fmt(calcPoints(a));
+}
+
+function calcPoints(a){
+  const qty = parseFloat(document.getElementById('f-qty').value)||0;
+  let pts = a.unit==='custom' ? qty : qty*(a.rate||0);
+  const b = document.getElementById('f-bonus');
+  if(b && b.checked && a.bonus) pts += a.bonus.points;
+  return pts;
+}
+
+function addEntry(catKey){
+  const a = currentActivity(catKey);
+  const qty = parseFloat(document.getElementById('f-qty').value)||0;
+  const date = document.getElementById('f-date').value || todayStr();
+  const note = document.getElementById('f-note').value.trim();
+  const nameEl = document.getElementById('f-name');
+  const detail = nameEl ? nameEl.value.trim() : '';
+  if(a.id==='carryover' && carriedSoFar(catKey)!==0){
+    alert(L(`This card already has carried-over points (${fmt(carriedSoFar(catKey))}). Each card can be brought in only once — delete the old 📦 entry first if it was wrong.`,
+            `หมวดนี้ยกแต้มมาแล้ว (${fmt(carriedSoFar(catKey))} แต้ม) ยกได้ครั้งเดียว ถ้ายอดเดิมผิด ให้ลบรายการ 📦 เดิมในประวัติก่อน`)); return;
+  }
+  if(a.needsName && !detail){ alert(L('Please fill in: '+a.needsName.enEN, 'กรุณากรอก: '+a.needsName.enTH)); return; }
+  if(qty<=0){ alert(L('Enter an amount greater than 0.','กรุณากรอกจำนวนที่มากกว่า 0')); return; }
+  const suffix = detail ? ` — ${detail}` : '';
+  pushEntry({
+    cat:catKey, date, time:nowTimeStr(), type:'earn',
+    activityId:a.id, nameEN:a.nameEN+suffix, nameTH:a.nameTH+suffix,
+    qty, unit:a.unit, points:calcPoints(a), note
+  });
+  render(true);
+}
+
+async function redeemEntry(catKey){
+  const desc = document.getElementById('r-desc').value.trim();
+  const pts = parseFloat(document.getElementById('r-points').value)||0;
+  const date = document.getElementById('r-date').value || todayStr();
+  if(pts<=0){ alert(L('Enter a points amount greater than 0.','กรุณากรอกจำนวนแต้มที่มากกว่า 0')); return; }
+  if(!desc){ alert(L('Please note what these points were redeemed for.','กรุณากรอกว่าแลกแต้มไปเพื่ออะไร')); return; }
+  if(pts>catRemaining(catKey) && !await ask(L('This exceeds your remaining balance. Redeem anyway?','จำนวนนี้เกินแต้มคงเหลือ ต้องการแลกต่อไหม'))) return;
+  pushEntry({cat:catKey, date, time:nowTimeStr(), type:'redeem', activityId:'redeem', nameEN:desc, nameTH:desc, qty:pts, unit:'custom', points:pts, note:''});
+  render(true);
+}
+
+/* ============== HOUSEWORK ============== */
+function renderHousework(){
+  const c = CATS.housework;
+  const groups = Object.entries(c.checklist).map(([gk,g])=>{
+    const items = g.items.map(it=>{
+      const u = it.perUnit ? PER_UNIT[it.perUnit] : null;
+      const done = todayCount(it.id);
+      const badge = done>0
+        ? `<span class="today-badge">✓ ${fmt(done)}${u?' '+T(done>1?u.en:u.enOne,u.thOne):' '+T('×','ครั้ง')}</span>` : '';
+      const qtyBox = u ? `
+        <div class="qty-box">
+          <button class="qty-step" onclick="stepQty('q_${it.id}',-1)">−</button>
+          <input type="number" id="q_${it.id}" value="1" min="1" step="1" class="qty-input">
+          <button class="qty-step" onclick="stepQty('q_${it.id}',1)">+</button>
+        </div>` : '';
+      const rate = u ? `+${fmt(it.points)} ${T('pts / '+u.enOne,'แต้ม/'+u.thOne)}` : `+${fmt(it.points)} ${T('pts','แต้ม')}`;
+      return `
+      <div class="check-item${done>0?' done-today':''}">
+        <div class="ci-main"><div class="txt">${T(esc(it.nameEN),esc(it.nameTH))}${badge}</div><div class="pts">${rate}</div></div>
+        ${qtyBox}
+        <button class="done-btn" onclick="logHousework('${gk}','${it.id}')">${T('Done ✓','ทำแล้ว ✓')}</button>
+      </div>`;
+    }).join('');
+    return `<div class="check-group"><h4>${T(g.nameEN,g.nameTH)}</h4>${items || `<p class="muted">${T('No items — add some in Settings.','ยังไม่มีรายการ — เพิ่มได้ที่หน้าตั้งค่า')}</p>`}</div>`;
+  }).join('');
+
+  return `
+    ${catHeader(c)}
+    <div class="panel">
+      <div class="panel-head">
+        <h3 style="margin:0;">${T('✅ Checklist — tap when done','✅ เช็คลิสต์ — กดเมื่อทำเสร็จ')}</h3>
+        <button class="reset-btn" onclick="resetToday()">${T('↺ Clear today','↺ ล้างวันนี้')}</button>
+      </div>
+      <p class="muted">${T('Green ticks show what you\'ve already done today — they clear on their own when a new day starts.','เครื่องหมายเขียวคือสิ่งที่ทำไปแล้ววันนี้ พอขึ้นวันใหม่จะรีเซตเองอัตโนมัติ')}</p>
+      ${groups}
+    </div>
+
+    <div class="panel">
+      <h3>${T('⏱️ Log by time — 1 pt per minute','⏱️ บันทึกตามเวลา — นาทีละ 1 แต้ม')}</h3>
+      <p class="muted">${T('For any housework not on the checklist, or when you\'d rather count actual time.','สำหรับงานที่ไม่มีในเช็คลิสต์ หรือเมื่ออยากคิดตามเวลาจริง')}</p>
+      <label>${T('What did you do?','ทำงานอะไร')}</label>
+      <input type="text" id="hw-min-name" placeholder="${L('e.g. tidied the kitchen','เช่น จัดครัว')}">
+      <div class="row2">
+        <div><label>${T('Minutes','จำนวนนาที')}</label><input type="number" id="hw-min-qty" value="0" min="0" step="any"></div>
+        <div><label>${T('Difficulty bonus','โบนัสความยาก')}</label><input type="number" id="hw-min-bonus" value="0" min="0" step="1"></div>
+      </div>
+      <button class="primary green-btn" onclick="logHouseworkMinutes()">${T('Add entry','บันทึกแต้ม')}</button>
+    </div>
+
+    <div class="panel">
+      <h3>${T('🗑️ Decluttering (custom points)','🗑️ คัดแยกของทิ้ง/บริจาค (กรอกแต้มเอง)')}</h3>
+      <label>${T('Points earned','แต้มที่ได้')}</label>
+      <input type="number" id="hw-declutter-pts" value="10" min="0" step="1">
+      <label>${T('Note (optional)','หมายเหตุ')}</label>
+      <input type="text" id="hw-declutter-note">
+      <button class="primary green-btn" onclick="logDeclutter()">${T('Add entry','บันทึกแต้ม')}</button>
+    </div>
+
+    <div class="panel">
+      <h3>${T('⋯ Other / carried-over points','⋯ อื่นๆ / แต้มยกมาจากแอพเดิม')}</h3>
+      <label>${T('Type','ประเภท')}</label>
+      <select id="hw-other-kind">
+        <option value="other">⋯ Other / อื่นๆ</option>
+        <option value="carryover">📦 Carried over / แต้มยกมาจากแอพเดิม</option>
+      </select>
+      <label>${T('What was it?','เรื่องอะไร')}</label>
+      <input type="text" id="hw-other-name" placeholder="${L('describe it briefly','อธิบายสั้นๆ')}">
+      <div class="row2">
+        <div><label>${T('Points','แต้ม')}</label><input type="number" id="hw-other-pts" value="0" min="0" step="any"></div>
+        <div><label>${T('Date','วันที่')}</label><input type="date" id="hw-other-date" value="${todayStr()}"></div>
+      </div>
+      <button class="primary green-btn" onclick="logHouseworkOther()">${T('Add entry','บันทึกแต้ม')}</button>
+    </div>
+
+    ${redeemPanel(c, L('e.g. something I wanted...','เช่น ของที่อยากได้...'))}
+    ${historyPanel(c)}
+  `;
+}
+
+function todayCount(activityId){
+  const t = todayStr();
+  return entries.filter(e=>e.cat==='housework' && e.activityId===activityId && e.date===t && e.type!=='redeem')
+                .reduce((s,e)=>s+(e.qty||1),0);
+}
+async function resetToday(){
+  const t = todayStr();
+  const todays = entries.filter(e=>e.cat==='housework' && e.date===t && e.type!=='redeem');
+  if(todays.length===0){ alert(L('Nothing logged today yet.','วันนี้ยังไม่มีรายการที่บันทึกไว้')); return; }
+  const pts = todays.reduce((s,e)=>s+e.points,0);
+  if(!await ask(L(`Clear today's ${todays.length} housework entries (${fmt(pts)} pts)? Earlier days stay untouched.`,
+                `ล้างรายการงานบ้านของวันนี้ ${todays.length} รายการ (${fmt(pts)} แต้ม) ใช่ไหม? วันก่อนหน้าจะไม่ถูกลบ`))) return;
+  entries = entries.filter(e=>!(e.cat==='housework' && e.date===t && e.type!=='redeem'));
+  tomb(todays);
+  render(true);
+}
+function stepQty(id, d){ const el=document.getElementById(id); el.value = Math.max(1,(parseInt(el.value)||1)+d); }
+
+function logHousework(gk, itemId){
+  const it = CATS.housework.checklist[gk].items.find(i=>i.id===itemId);
+  let qty=1, unit='count', sEN='', sTH='';
+  if(it.perUnit && PER_UNIT[it.perUnit]){
+    const el = document.getElementById('q_'+it.id);
+    qty = Math.max(1, parseInt(el && el.value)||1);
+    const u = PER_UNIT[it.perUnit];
+    unit = it.perUnit; sEN = ` (${qty} ${qty>1?u.en:u.enOne})`; sTH = ` (${qty} ${u.thOne})`;
+  }
+  pushEntry({cat:'housework', date:todayStr(), time:nowTimeStr(), type:'earn',
+    activityId:it.id, nameEN:it.nameEN+sEN, nameTH:it.nameTH+sTH, qty, unit, points:it.points*qty, note:''});
+  render(true);
+}
+function logHouseworkMinutes(){
+  const mins = parseFloat(document.getElementById('hw-min-qty').value)||0;
+  const name = document.getElementById('hw-min-name').value.trim();
+  const bonus = parseFloat(document.getElementById('hw-min-bonus').value)||0;
+  if(mins<=0){ alert(L('Enter the number of minutes worked.','กรุณากรอกจำนวนนาทีที่ทำ')); return; }
+  if(!name){ alert(L('Name the task you did.','กรุณากรอกชื่องานที่ทำ')); return; }
+  pushEntry({cat:'housework', date:todayStr(), time:nowTimeStr(), type:'earn', activityId:'by_minute',
+    nameEN:name+` (${mins} min${bonus?' +bonus '+bonus:''})`, nameTH:name+` (${mins} นาที${bonus?' +โบนัส '+bonus:''})`,
+    qty:mins, unit:'min', points:mins+bonus, note:''});
+  render(true);
+}
+function logHouseworkOther(){
+  const kind = document.getElementById('hw-other-kind').value;
+  const name = document.getElementById('hw-other-name').value.trim();
+  const pts = parseFloat(document.getElementById('hw-other-pts').value)||0;
+  const date = document.getElementById('hw-other-date').value || todayStr();
+  if(kind==='carryover' && carriedSoFar('housework')!==0){
+    alert(L(`Housework already has carried-over points (${fmt(carriedSoFar('housework'))}). Delete the old 📦 entry first if it was wrong.`,
+            `งานบ้านยกแต้มมาแล้ว (${fmt(carriedSoFar('housework'))} แต้ม) ถ้ายอดเดิมผิด ให้ลบรายการ 📦 เดิมในประวัติก่อน`)); return;
+  }
+  if(pts<=0){ alert(L('Enter a points amount greater than 0.','กรุณากรอกจำนวนแต้มที่มากกว่า 0')); return; }
+  if(!name){ alert(L('Please describe what this is for.','กรุณากรอกว่าเป็นเรื่องอะไร')); return; }
+  const base = kind==='carryover' ? {en:'📦 Carried over from old app', th:'📦 แต้มยกมาจากแอพเดิม'} : {en:'⋯ Other', th:'⋯ อื่นๆ'};
+  pushEntry({cat:'housework', date, time:nowTimeStr(), type:'earn', activityId:kind,
+    nameEN:`${base.en} — ${name}`, nameTH:`${base.th} — ${name}`, qty:pts, unit:'custom', points:pts, note:''});
+  render(true);
+}
+function logDeclutter(){
+  const pts = parseFloat(document.getElementById('hw-declutter-pts').value)||0;
+  const note = document.getElementById('hw-declutter-note').value.trim();
+  if(pts<=0){ alert(L('Enter a points amount greater than 0.','กรุณากรอกจำนวนแต้มที่มากกว่า 0')); return; }
+  pushEntry({cat:'housework', date:todayStr(), time:nowTimeStr(), type:'earn', activityId:'declutter',
+    nameEN:'Decluttering (discard/donate)', nameTH:'คัดแยกของทิ้ง/บริจาค', qty:pts, unit:'custom', points:pts, note});
+  render(true);
+}
+
+/* ============== SETTINGS PAGE ============== */
+function unitOptions(sel){
+  return Object.entries(UNIT_LABEL).map(([k,v])=>`<option value="${k}" ${k===sel?'selected':''}>${L(v.en,v.th)}</option>`).join('');
+}
+function perUnitOptions(sel){
+  return `<option value="" ${!sel?'selected':''}>${L('— single tap','— กดครั้งเดียว')}</option>` +
+    Object.entries(PER_UNIT).map(([k,v])=>`<option value="${k}" ${k===sel?'selected':''}>${L('per '+v.enOne,'ต่อ'+v.thOne)}</option>`).join('');
+}
+
+function renderSettings(){
+  const cats = Object.values(CATS).filter(c=>c.key!=='dashboard');
+  if(!CATS[setCat] || setCat==='dashboard') setCat = 'dhamma';
+  const catOpts = cats.map(c=>`<option value="${c.key}" ${c.key===setCat?'selected':''}>${c.icon} ${L(c.nameEN,c.nameTH)}</option>`).join('');
+  const body = setCat==='housework' ? renderSetChecklist() : renderSetActs(setCat);
+  return `
+    <div class="cat-header other wide">
+      <div class="title">⚙️ ${T('Settings','ตั้งค่า')}</div>
+      <div class="reward">${T(
+        'Change names and points, add or remove activities — no code editing needed. Every change saves by itself. Entries you already logged keep the points they had.',
+        'แก้ชื่อ แก้แต้ม เพิ่มหรือลบกิจกรรมได้จากหน้านี้ ไม่ต้องแตะโค้ด แก้แล้วบันทึกเองทันที รายการที่บันทึกไปแล้วแต้มไม่เปลี่ยนตาม')}</div>
+    </div>
+    ${renderSyncPanel()}
+    <div class="panel wide">
+      <h3>${T('✏️ Activities & points','✏️ กิจกรรมและแต้ม')}</h3>
+      <label>${T('Choose a card to edit','เลือกหมวดที่จะแก้')}</label>
+      <select onchange="setCat=this.value; render()">${catOpts}</select>
+      ${body}
+    </div>
+    <div class="panel wide">
+      <h3>${T('🗂️ Back up your settings','🗂️ สำรองการตั้งค่า')}</h3>
+      <p class="muted">${T(
+        'The CSV backup holds your entries only. If you changed activities here, also download this settings file so a new device gets the same list.',
+        'ไฟล์ CSV เก็บแค่รายการแต้ม ถ้าแก้กิจกรรมในหน้านี้ ให้ดาวน์โหลดไฟล์ตั้งค่าไว้ด้วย เวลาย้ายเครื่องจะได้รายการกิจกรรมเหมือนเดิม')}</p>
+      <div class="tool-row">
+        <button class="tool-btn" onclick="downloadSettings()">${T('⬇ Download settings','⬇ ดาวน์โหลดการตั้งค่า')}</button>
+        <label class="tool-btn">${T('⬆ Upload settings','⬆ อัปโหลดการตั้งค่า')}<input type="file" accept=".json,application/json" onchange="uploadSettings(event)"></label>
+        <button class="tool-btn danger" onclick="resetSettings()">${T('↺ Back to original list','↺ กลับเป็นรายการตั้งต้น')}</button>
+      </div>
+    </div>
+  `;
+}
+
+function renderSetActs(catKey){
+  const c = CATS[catKey];
+  const rows = c.activities.map((a,i)=>`
+    <div class="set-row">
+      <div class="two">
+        <input type="text" value="${esc(a.nameEN)}" placeholder="English name" onchange="editAct('${catKey}',${i},'nameEN',this.value)">
+        <input type="text" value="${esc(a.nameTH)}" placeholder="ชื่อภาษาไทย" onchange="editAct('${catKey}',${i},'nameTH',this.value)">
+      </div>
+      <div class="three">
+        <select onchange="editAct('${catKey}',${i},'unit',this.value,true)">${unitOptions(a.unit)}</select>
+        <input type="number" step="any" value="${a.rate}" ${a.unit==='custom'?'disabled':''} title="${L('points per unit','แต้มต่อหน่วย')}" onchange="editAct('${catKey}',${i},'rate',this.value)">
+        <button class="del-btn" title="${L('Delete','ลบ')}" onclick="delAct('${catKey}',${i})">🗑</button>
+      </div>
+      ${a.bonus?`<div class="tag">⭐ ${T('Has bonus tick-box: '+esc(a.bonus.labelEN),'มีช่องติ๊กโบนัส: '+esc(a.bonus.labelTH))}</div>`:''}
+    </div>`).join('');
+  return `
+    <p class="set-help">${T(
+      'Each row: English name · Thai name · unit · points per unit · delete. A negative number takes points away (e.g. −2).',
+      'แต่ละแถว: ชื่ออังกฤษ · ชื่อไทย · หน่วย · แต้มต่อหน่วย · ปุ่มลบ ใส่เลขติดลบได้ถ้าเป็นการหักแต้ม (เช่น −2)')}</p>
+    ${rows || `<p class="muted">${T('No activities yet.','ยังไม่มีกิจกรรม')}</p>`}
+    <div class="set-row set-add">
+      <b style="font-size:.85rem;">➕ ${T('Add a new activity','เพิ่มกิจกรรมใหม่')}</b>
+      <div class="two">
+        <input type="text" id="na-en" placeholder="English name">
+        <input type="text" id="na-th" placeholder="ชื่อภาษาไทย">
+      </div>
+      <div class="three">
+        <select id="na-unit">${unitOptions('count')}</select>
+        <input type="number" id="na-rate" step="any" value="5" title="${L('points per unit','แต้มต่อหน่วย')}">
+        <span></span>
+      </div>
+      <label class="chk"><input type="checkbox" id="na-detail"> ${T('Ask “what exactly?” when logging (adds a text box)','ให้มีช่องกรอกรายละเอียดตอนบันทึก')}</label>
+      <button class="primary other-btn" style="margin-top:4px;" onclick="addAct('${catKey}')">${T('Add activity','เพิ่มกิจกรรม')}</button>
+    </div>`;
+}
+
+function editAct(catKey, i, field, val, rerender){
+  const a = CATS[catKey].activities[i];
+  if(!a) return;
+  a[field] = field==='rate' ? (parseFloat(val)||0) : val;
+  markConfigChanged();
+  if(rerender) render(true); else saveAll();
+}
+async function delAct(catKey, i){
+  const a = CATS[catKey].activities[i];
+  if(!await ask(L(`Remove “${a.nameEN}” from the list?\nPast entries are kept.`,`ลบ “${a.nameTH}” ออกจากรายการใช่ไหม?\nแต้มที่บันทึกไปแล้วไม่หาย`))) return;
+  CATS[catKey].activities.splice(i,1);
+  markConfigChanged(); render(true);
+}
+function addAct(catKey){
+  let en = document.getElementById('na-en').value.trim();
+  let th = document.getElementById('na-th').value.trim();
+  if(!en && !th){ alert(L('Please type a name.','กรุณาพิมพ์ชื่อกิจกรรม')); return; }
+  if(!en) en = th; if(!th) th = en;
+  const a = {id:'u_'+Date.now().toString(36), nameEN:en, nameTH:th,
+    unit:document.getElementById('na-unit').value, rate:parseFloat(document.getElementById('na-rate').value)||0};
+  if(document.getElementById('na-detail').checked)
+    a.needsName = {enEN:'Details', enTH:'รายละเอียด', phEN:'describe briefly', phTH:'อธิบายสั้นๆ'};
+  CATS[catKey].activities.push(a);
+  markConfigChanged(); render(true);
+}
+
+function renderSetChecklist(){
+  const groups = Object.entries(CATS.housework.checklist).map(([gk,g])=>{
+    const rows = g.items.map((it,i)=>`
+      <div class="set-row">
+        <div class="two">
+          <input type="text" value="${esc(it.nameEN)}" placeholder="English name" onchange="editItem('${gk}',${i},'nameEN',this.value)">
+          <input type="text" value="${esc(it.nameTH)}" placeholder="ชื่อภาษาไทย" onchange="editItem('${gk}',${i},'nameTH',this.value)">
+        </div>
+        <div class="three">
+          <select onchange="editItem('${gk}',${i},'perUnit',this.value)">${perUnitOptions(it.perUnit)}</select>
+          <input type="number" step="any" value="${it.points}" title="${L('points','แต้ม')}" onchange="editItem('${gk}',${i},'points',this.value)">
+          <button class="del-btn" title="${L('Delete','ลบ')}" onclick="delItem('${gk}',${i})">🗑</button>
+        </div>
+      </div>`).join('');
+    return `
+      <div class="set-group-title">${T(g.nameEN,g.nameTH)}</div>
+      ${rows}
+      <div class="set-row set-add">
+        <div class="two">
+          <input type="text" id="ni-en-${gk}" placeholder="➕ English name">
+          <input type="text" id="ni-th-${gk}" placeholder="➕ ชื่อภาษาไทย">
+        </div>
+        <div class="three">
+          <select id="ni-unit-${gk}">${perUnitOptions('')}</select>
+          <input type="number" id="ni-pts-${gk}" step="any" value="5">
+          <button class="del-btn" style="font-size:1.2rem;" title="${L('Add','เพิ่ม')}" onclick="addItem('${gk}')">➕</button>
+        </div>
+      </div>`;
+  }).join('');
+  return `<p class="set-help">${T(
+    'Each row: English name · Thai name · single tap or count per room/shelf… · points · delete.',
+    'แต่ละแถว: ชื่ออังกฤษ · ชื่อไทย · กดครั้งเดียว หรือนับต่อห้อง/ชั้น… · แต้ม · ปุ่มลบ')}</p>${groups}`;
+}
+function editItem(gk, i, field, val){
+  const it = CATS.housework.checklist[gk].items[i];
+  if(!it) return;
+  if(field==='points') it.points = parseFloat(val)||0;
+  else if(field==='perUnit'){ if(val) it.perUnit = val; else delete it.perUnit; }
+  else it[field] = val;
+  markConfigChanged(); saveAll();
+}
+async function delItem(gk, i){
+  const it = CATS.housework.checklist[gk].items[i];
+  if(!await ask(L(`Remove “${it.nameEN}” from the checklist?\nPast entries are kept.`,`ลบ “${it.nameTH}” ออกจากเช็คลิสต์ใช่ไหม?\nแต้มที่บันทึกไปแล้วไม่หาย`))) return;
+  CATS.housework.checklist[gk].items.splice(i,1);
+  markConfigChanged(); render(true);
+}
+function addItem(gk){
+  let en = document.getElementById('ni-en-'+gk).value.trim();
+  let th = document.getElementById('ni-th-'+gk).value.trim();
+  if(!en && !th){ alert(L('Please type a name.','กรุณาพิมพ์ชื่องาน')); return; }
+  if(!en) en = th; if(!th) th = en;
+  const it = {id:'u_'+Date.now().toString(36), nameEN:en, nameTH:th, points:parseFloat(document.getElementById('ni-pts-'+gk).value)||0};
+  const pu = document.getElementById('ni-unit-'+gk).value;
+  if(pu) it.perUnit = pu;
+  CATS.housework.checklist[gk].items.push(it);
+  markConfigChanged(); render(true);
+}
+
+function downloadFile(content, name, type){
+  const blob = new Blob([content], {type});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = name;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(()=>URL.revokeObjectURL(url), 1000);
+}
+function downloadSettings(){
+  downloadFile(JSON.stringify({app:'activity-to-opportunity', kind:'settings', v:2, config:currentConfig()}, null, 2),
+    'points_settings_'+todayStr()+'.json', 'application/json');
+}
+function uploadSettings(evt){
+  const file = evt.target.files[0]; if(!file) return;
+  const reader = new FileReader();
+  reader.onload = async e=>{
+    try{
+      const d = JSON.parse(e.target.result);
+      const cfg = d.config || d;
+      if(!cfg.acts && !cfg.checklist) throw 0;
+      if(!await ask(L('Replace your current activity list with the one in this file?','ใช้รายการกิจกรรมจากไฟล์นี้แทนของเดิมใช่ไหม?'))) return;
+      applyConfig(cfg); markConfigChanged(); render();
+      alert(L('Settings loaded.','โหลดการตั้งค่าเรียบร้อย'));
+    }catch(err){ alert(L('This is not a settings file from this app.','ไฟล์นี้ไม่ใช่ไฟล์ตั้งค่าของแอปนี้')); }
+  };
+  reader.readAsText(file);
+  evt.target.value = '';
+}
+async function resetSettings(){
+  if(!await ask(L('Go back to the original activity list? Your logged points are not affected.','กลับไปใช้รายการกิจกรรมตั้งต้นใช่ไหม? แต้มที่บันทึกไว้ไม่หาย'))) return;
+  applyConfig(null); configCustom = false; configUpdated = Date.now(); markDirty(); render();
+}
+
+/* ============== CSV EXPORT ============== */
+const CSV_HEADER = ['category','type','date','time','activity_en','activity_th','qty','unit','points','note','activity_id','uid'];
+function csvEscape(v){ v = String(v ?? ''); return /[",\n\r]/.test(v) ? '"'+v.replace(/"/g,'""')+'"' : v; }
+function downloadCSV(scope){
+  const list = scope==='all' ? entries : entries.filter(e=>e.cat===scope);
+  const lines = [CSV_HEADER.join(',')];
+  list.forEach(e=>lines.push([e.cat, e.type||'earn', e.date, e.time, e.nameEN, e.nameTH, e.qty, e.unit, e.points, e.note||'', e.activityId||'', e.gid||''].map(csvEscape).join(',')));
+  downloadFile('﻿'+lines.join('\r\n'),
+    (scope==='all' ? 'points_all_categories' : 'points_'+scope)+'_'+todayStr()+'.csv', 'text/csv;charset=utf-8;');
+  if(scope==='all'){ lastBackup = todayStr(); render(true); }
+}
+
+/* ============== CSV IMPORT (merge / replace, skips duplicates) ============== */
+function parseCSV(text){
+  const rows = []; let row = [], field = '', q = false;
+  for(let i=0;i<text.length;i++){
+    const ch = text[i];
+    if(q){
+      if(ch==='"'){ if(text[i+1]==='"'){ field+='"'; i++; } else q=false; }
+      else field += ch;
+    } else {
+      if(ch==='"') q = true;
+      else if(ch===','){ row.push(field); field=''; }
+      else if(ch==='\n'){ row.push(field); rows.push(row); row=[]; field=''; }
+      else if(ch!=='\r') field += ch;
+    }
+  }
+  if(field.length || row.length){ row.push(field); rows.push(row); }
+  return rows.filter(r=>r.length>1 || r[0]!=='');
+}
+
+/* Old CSV files have no activity_id — work it out from the name so housework ✓ ticks come back */
+function guessActivityId(cat, nameEN){
+  let cands = [];
+  if(cat==='housework'){
+    Object.values(CATS.housework.checklist).forEach(g=>cands.push(...g.items));
+    cands.push({id:'declutter', nameEN:'Decluttering (discard/donate)'});
+    cands.push({id:'carryover', nameEN:'📦 Carried over from old app'}, {id:'other', nameEN:'⋯ Other'});
+  } else cands = allActs(cat).slice();
+  cands.sort((a,b)=>b.nameEN.length-a.nameEN.length);
+  const m = cands.find(a=>a.nameEN && nameEN.startsWith(a.nameEN));
+  return m ? m.id : '';
+}
+
+function entryKey(e){
+  return [e.cat, e.type||'earn', e.date, e.time||'', String(e.nameEN||'').trim(), String(Math.round((+e.points||0)*100)/100)].join('|');
+}
+
+function uploadCSV(evt){
+  const file = evt.target.files[0]; if(!file) return;
+  const reader = new FileReader();
+  reader.onload = e=>{
+    let text = e.target.result;
+    if(text.charCodeAt(0)===0xFEFF) text = text.slice(1);
+    const rows = parseCSV(text);
+    if(rows.length<2){ alert(L('Empty or invalid CSV file.','ไฟล์ CSV ว่างเปล่าหรือไม่ถูกต้อง')); return; }
+    const head = rows[0].map(h=>h.trim().toLowerCase());
+    const get = (r,n)=>{ const i=head.indexOf(n); return i>=0 ? (r[i]||'').trim() : ''; };
+    if(head.indexOf('category')<0 || head.indexOf('points')<0){
+      alert(L('This CSV is not from this app (missing “category” or “points” column).','ไฟล์ CSV นี้ไม่ใช่ของแอปนี้ (ไม่มีคอลัมน์ category หรือ points)')); return;
+    }
+    const list = []; let skipped = 0;
+    for(let i=1;i<rows.length;i++){
+      const r = rows[i];
+      const cat = get(r,'category');
+      if(!CATS[cat] || cat==='dashboard'){ skipped++; continue; }
+      const type = get(r,'type')==='redeem' ? 'redeem' : 'earn';
+      const nameEN = get(r,'activity_en');
+      list.push({
+        cat, type, date:get(r,'date')||todayStr(), time:get(r,'time'),
+        activityId: get(r,'activity_id') || (type==='redeem' ? 'redeem' : guessActivityId(cat, nameEN)),
+        nameEN, nameTH:get(r,'activity_th')||nameEN,
+        qty:parseFloat(get(r,'qty'))||0, unit:get(r,'unit')||'count',
+        points:parseFloat(get(r,'points'))||0, note:get(r,'note'),
+        gid:get(r,'uid'), upd:1
+      });
+    }
+    assignGids(list);
+    if(!list.length){ alert(L('No usable rows found in this file.','ไม่พบรายการที่ใช้ได้ในไฟล์นี้')); return; }
+    showImportDialog(list, file.name, skipped);
+  };
+  reader.readAsText(file);
+  evt.target.value = '';
+}
+
+function showImportDialog(list, fname, skipped){
+  const counts = {};
+  entries.forEach(e=>{ const k=entryKey(e); counts[k]=(counts[k]||0)+1; });
+  const fresh = []; let dup = 0;
+  const have = new Set(entries.map(e=>e.gid));
+  list.forEach(e=>{ const k=entryKey(e);
+    if(have.has(e.gid)){ dup++; if(counts[k]>0) counts[k]--; }
+    else if(counts[k]>0){ counts[k]--; dup++; }
+    else fresh.push(e); });
+  pendingImport = {list, fresh};
+
+  const div = document.createElement('div');
+  div.className = 'modal-bg'; div.id = 'import-modal';
+  div.innerHTML = `
+    <div class="modal">
+      <h3>⬆ ${T('Upload CSV','อัปโหลด CSV')}</h3>
+      <p class="muted" style="margin:0;word-break:break-all;">📄 ${esc(fname)}</p>
+      <div class="stat-lines">
+        <div>${T('Entries in this file','รายการในไฟล์')}<b>${list.length}</b></div>
+        <div>${T('Entries already in the app','รายการที่มีในแอปตอนนี้')}<b>${entries.length}</b></div>
+        <div>${T('New — not in the app yet','ใหม่ — ยังไม่มีในแอป')}<b style="color:var(--green-dark)">${fresh.length}</b></div>
+        <div>${T('Duplicates — already in the app','ซ้ำ — มีอยู่แล้ว')}<b>${dup}</b></div>
+        ${skipped?`<div>${T('Rows that could not be read','แถวที่อ่านไม่ได้')}<b>${skipped}</b></div>`:''}
+      </div>
+
+      <button class="primary green-btn" onclick="doImport('merge')" ${fresh.length?'':'disabled'}>
+        ${T(`➕ Merge — add ${fresh.length} new`,`➕ รวม — เพิ่ม ${fresh.length} รายการใหม่`)}</button>
+      <p class="opt-desc">${fresh.length ? T(
+        'Keeps everything in the app and adds only what\'s missing. Duplicates are skipped, so pressing this twice is safe.',
+        'ของเดิมในแอปอยู่ครบ เพิ่มเฉพาะที่ยังไม่มี รายการซ้ำข้ามให้ กดซ้ำกี่ครั้งแต้มก็ไม่เบิ้ล')
+        : T('Nothing new — everything in this file is already in the app.','ไม่มีอะไรใหม่ ทุกรายการในไฟล์มีอยู่ในแอปแล้ว')}</p>
+
+      <button class="primary red-btn" onclick="doImport('replace')">
+        ${T('♻️ Replace — use this file only','♻️ แทนที่ — ใช้ไฟล์นี้อย่างเดียว')}</button>
+      <p class="opt-desc">${T(
+        `Deletes the ${entries.length} entries in the app, then loads the ${list.length} from the file. Use this when moving to a new device or restoring an old backup.`,
+        `ลบ ${entries.length} รายการในแอปทิ้ง แล้วใช้ ${list.length} รายการจากไฟล์แทน เหมาะกับตอนย้ายเครื่องหรือกู้ข้อมูลเก่า`)}</p>
+
+      <button class="secondary" onclick="closeModal()">${T('Cancel','ยกเลิก')}</button>
+    </div>`;
+  div.addEventListener('click', ev=>{ if(ev.target===div) closeModal(); });
+  document.body.appendChild(div);
+}
+function closeModal(){ const m=document.getElementById('import-modal'); if(m) m.remove(); pendingImport=null; }
+async function doImport(mode){
+  if(!pendingImport) return;
+  let msg;
+  if(mode==='replace'){
+    if(entries.length && !await ask(L(`Really delete the ${entries.length} entries now in the app?`,`ยืนยันลบ ${entries.length} รายการที่อยู่ในแอปตอนนี้?`))) return;
+    const keep = new Set(pendingImport.list.map(e=>e.gid));
+    tomb(entries.filter(e=>!keep.has(e.gid)));
+    uid = 1;
+    entries = pendingImport.list.map(e=>({...e, id:uid++}));
+    markDirty();
+    msg = L(`Done — the app now holds the ${entries.length} entries from the file.`,`เรียบร้อย — ตอนนี้แอปมี ${entries.length} รายการจากไฟล์`);
+  } else {
+    pendingImport.fresh.forEach(e=>entries.push({...e, id:uid++}));
+    markDirty();
+    msg = L(`Done — added ${pendingImport.fresh.length} new entries.`,`เรียบร้อย — เพิ่ม ${pendingImport.fresh.length} รายการใหม่`);
+  }
+  entries.sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||'')) || a.id-b.id);
+  closeModal(); render(); alert(msg);
+}
+
+/* ============== GOOGLE SHEET SYNC ============== */
+/* This is the small program the user pastes into their own Google Sheet (Extensions → Apps Script).
+   It receives entries from the app, merges them with what is already in the Sheet, and sends the full list back. */
+const APPS_SCRIPT = "// Activity → Opportunity · Google Sheet link (v2)\n// Paste this whole file into Extensions → Apps Script, then Deploy → New deployment → Web app.\n// The app keeps its raw data in the hidden sheets \"Entries\" and \"Settings\" — please don't edit those by hand.\n// The sheets บันทึก / สรุป / แยกกิจกรรม / รายเดือน are rebuilt automatically every time the app syncs.\n\nconst HEAD = ['uid','category','type','date','time','activity_id','activity_en','activity_th','qty','unit','points','note','updated','deleted'];\nconst TEXT_COLS = ['uid','category','type','date','time','activity_id','activity_en','activity_th','unit','note'];\n\nconst CATS = {\n  dhamma:    { th: '🧘🏻‍♀️ ปฏิบัติธรรม', bg: '#F6E7BE' },\n  intellect: { th: '📝 สติปัญญา',        bg: '#E3E7EE' },\n  volunteer: { th: '🙏🏻 งานอาสา',        bg: '#D6E6F7' },\n  housework: { th: '🏡 งานบ้าน',          bg: '#D9EEDC' },\n  health:    { th: '🥗 สุขภาพ',            bg: '#F9DADF' },\n  other:     { th: '💜 อื่นๆ',              bg: '#E6DBF5' }\n};\nconst CAT_ORDER = ['dhamma', 'intellect', 'volunteer', 'housework', 'health', 'other'];\nconst UNIT_TH = { min: 'นาที', count: 'ครั้ง', baht: 'บาท', meal: 'มื้อ', hour: 'ชั่วโมง', room: 'ห้อง', shelf: 'ชั้น', bag: 'ถุง', round: 'รอบ', unit: 'เครื่อง' };\nconst MONTH_TH = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];\nconst SHEET_LOG = 'บันทึก', SHEET_SUM = 'สรุป', SHEET_ACT = 'แยกกิจกรรม', SHEET_MON = 'รายเดือน';\n\nfunction doGet() {\n  const ss = SpreadsheetApp.getActive();\n  return out({ ok: true, app: 'activity-to-opportunity', sheetUrl: ss.getUrl(), name: ss.getName() });\n}\n\nfunction doPost(e) {\n  const lock = LockService.getScriptLock();\n  lock.waitLock(25000);\n  try {\n    const req = JSON.parse(e.postData.contents);\n    const ss = SpreadsheetApp.getActive();\n    const tz = ss.getSpreadsheetTimeZone();\n    const sh = ss.getSheetByName('Entries') || ss.insertSheet('Entries');\n    const last = sh.getLastRow();\n    const data = last > 1 ? sh.getRange(2, 1, last - 1, HEAD.length).getValues() : [];\n    const map = {}, order = [];\n    data.forEach(function (r) {\n      const o = {};\n      HEAD.forEach(function (h, i) {\n        let v = r[i];\n        if (v instanceof Date) v = Utilities.formatDate(v, tz, h === 'time' ? 'HH:mm' : 'yyyy-MM-dd');\n        o[h] = v;\n      });\n      if (!o.uid) return;\n      o.uid = String(o.uid);\n      if (!map[o.uid]) order.push(o.uid);\n      map[o.uid] = o;\n    });\n    (req.entries || []).forEach(function (x) {\n      const cur = map[x.uid];\n      if (!cur) { x.deleted = ''; map[x.uid] = x; order.push(x.uid); }\n      else if (!cur.deleted && Number(x.updated) > Number(cur.updated)) { x.deleted = ''; map[x.uid] = x; }\n    });\n    const now = Date.now();\n    (req.deletes || []).forEach(function (id) {\n      const cur = map[id];\n      if (cur) { cur.deleted = 1; cur.updated = now; }\n      else { map[id] = { uid: id, deleted: 1, updated: now }; order.push(id); }\n    });\n    const rows = order.map(function (id) {\n      return HEAD.map(function (h) { const v = map[id][h]; return (v === undefined || v === null) ? '' : v; });\n    });\n    sh.clearContents();\n    sh.getRange(1, 1, 1, HEAD.length).setValues([HEAD]).setFontWeight('bold');\n    sh.setFrozenRows(1);\n    if (rows.length) {\n      const rg = sh.getRange(2, 1, rows.length, HEAD.length);\n      rg.setNumberFormats(rows.map(function () { return HEAD.map(function (h) { return TEXT_COLS.indexOf(h) >= 0 ? '@' : '0.##'; }); }));\n      rg.setValues(rows);\n    }\n    const cs = ss.getSheetByName('Settings') || ss.insertSheet('Settings');\n    let cfg = String(cs.getRange('A1').getValue() || '');\n    let cfgUpd = Number(cs.getRange('B1').getValue()) || 0;\n    if (req.configUpdated && Number(req.configUpdated) > cfgUpd) {\n      cfg = req.config ? JSON.stringify(req.config) : '';\n      cfgUpd = Number(req.configUpdated);\n      cs.getRange('A1:B1').setNumberFormats([['@', '0']]).setValues([[cfg, cfgUpd]]);\n      cs.getRange('A2').setValue('(Activity list used by the app — please do not edit by hand)');\n    }\n\n    const live = order.filter(function (id) { return !map[id].deleted; }).map(function (id) { return map[id]; });\n    let viewError = '';\n    try { buildViews(ss, live); tidySheets(ss); } catch (err) { viewError = String(err); }\n\n    return out({\n      ok: true, sheetUrl: ss.getUrl(), viewError: viewError,\n      entries: live,\n      deleted: order.filter(function (id) { return map[id].deleted; }),\n      config: cfg ? JSON.parse(cfg) : null, configUpdated: cfgUpd\n    });\n  } catch (err) {\n    return out({ ok: false, error: String(err) });\n  } finally {\n    lock.releaseLock();\n  }\n}\n\nfunction out(o) {\n  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);\n}\n\n/* ---------- Readable sheets ---------- */\n\nfunction buildViews(ss, list) {\n  const tz = ss.getSpreadsheetTimeZone();\n  const nowD = new Date();\n  const today = Utilities.formatDate(nowD, tz, 'yyyy-MM-dd');\n  const month = today.slice(0, 7);\n  const weekStart = Utilities.formatDate(new Date(nowD.getTime() - 6 * 86400000), tz, 'yyyy-MM-dd');\n  const stamp = Utilities.formatDate(nowD, tz, 'yyyy-MM-dd HH:mm');\n\n  const items = list.filter(function (e) { return CATS[e.category]; }).map(function (e) {\n    return {\n      cat: e.category, redeem: e.type === 'redeem', date: String(e.date), time: String(e.time || ''),\n      id: String(e.activity_id || ''), name: String(e.activity_th || e.activity_en || ''),\n      qty: Number(e.qty) || 0, unit: String(e.unit || ''), pts: Number(e.points) || 0, note: String(e.note || '')\n    };\n  });\n  items.sort(function (a, b) { const x = a.date + a.time, y = b.date + b.time; return x < y ? -1 : x > y ? 1 : 0; });\n\n  /* 1) บันทึก — timeline, newest first, with running balance per card */\n  const bal = {}, logRows = [], logBg = [], logFc = [];\n  items.forEach(function (e) {\n    const signed = e.redeem ? -Math.abs(e.pts) : e.pts;\n    bal[e.cat] = (bal[e.cat] || 0) + signed;\n    logRows.push([e.date, e.time, CATS[e.cat].th, (e.redeem ? '🎁 แลก: ' : '') + e.name, amountText(e.qty, e.unit, e.redeem), signed, bal[e.cat], e.note]);\n    logBg.push(fill(8, CATS[e.cat].bg));\n    logFc.push(fill(8, e.redeem ? '#A04653' : '#3D3540'));\n  });\n  logRows.reverse(); logBg.reverse(); logFc.reverse();\n  writeTable(ss, SHEET_LOG, 0,\n    ['วันที่', 'เวลา', 'หมวด', 'กิจกรรม', 'จำนวน', 'แต้ม', 'คงเหลือในหมวด', 'หมายเหตุ'], logRows,\n    { text: [0, 1, 2, 3, 4, 7], bg: logBg, fc: logFc, filter: true, widths: [95, 55, 130, 330, 90, 70, 115, 220] });\n\n  /* 2) สรุป — per card totals */\n  const S = {};\n  CAT_ORDER.forEach(function (k) { S[k] = { earn: 0, red: 0, today: 0, week: 0, month: 0 }; });\n  items.forEach(function (e) {\n    const s = S[e.cat];\n    if (e.redeem) { s.red += Math.abs(e.pts); return; }\n    s.earn += e.pts;\n    if (e.date === today) s.today += e.pts;\n    if (e.date >= weekStart && e.date <= today) s.week += e.pts;\n    if (e.date.slice(0, 7) === month) s.month += e.pts;\n  });\n  const sumRows = CAT_ORDER.map(function (k) { const s = S[k]; return [CATS[k].th, s.earn - s.red, s.earn, s.red, s.today, s.week, s.month]; });\n  const tot = [1, 2, 3, 4, 5, 6].map(function (i) { return sumRows.reduce(function (a, r) { return a + r[i]; }, 0); });\n  sumRows.push(['รวมทุกหมวด'].concat(tot));\n  writeTable(ss, SHEET_SUM, 1,\n    ['หมวด', 'คงเหลือ', 'สะสมทั้งหมด', 'แลกไปแล้ว', 'วันนี้', '7 วันล่าสุด', 'เดือนนี้'], sumRows,\n    {\n      text: [0], bg: CAT_ORDER.map(function (k) { return fill(7, CATS[k].bg); }).concat([fill(7, '#FFFDF8')]), boldLast: true,\n      widths: [150, 100, 110, 100, 80, 100, 90],\n      foot: ['อัปเดตล่าสุด: ' + stamp, 'แต้มสีเงิน (สติปัญญา) แยกกระเป๋า ห้ามรวมกับแต้มสุขภาพและงานบ้าน']\n    });\n\n  /* 3) แยกกิจกรรม — totals per activity (earned only) */\n  const G = {};\n  items.forEach(function (e) {\n    if (e.redeem) return;\n    let name = baseName(e.name);\n    if (e.id === 'by_minute') name = '⏱️ งานบ้านคิดตามเวลา';\n    const key = e.cat + '|' + (e.id && e.id !== 'other' && e.id !== 'carryover' ? e.id : name);\n    const g = G[key] || (G[key] = { cat: e.cat, name: name, unit: e.unit, n: 0, qty: 0, pts: 0, mn: 0, mpts: 0 });\n    g.n++; g.qty += e.qty; g.pts += e.pts;\n    if (e.date.slice(0, 7) === month) { g.mn++; g.mpts += e.pts; }\n  });\n  const groups = Object.keys(G).map(function (k) { return G[k]; });\n  groups.sort(function (a, b) { return (CAT_ORDER.indexOf(a.cat) - CAT_ORDER.indexOf(b.cat)) || (b.pts - a.pts); });\n  writeTable(ss, SHEET_ACT, 2,\n    ['หมวด', 'กิจกรรม', 'จำนวนครั้ง', 'รวมทั้งหมด', 'แต้มรวม', 'เดือนนี้ (ครั้ง)', 'เดือนนี้ (แต้ม)'],\n    groups.map(function (g) { return [CATS[g.cat].th, g.name, g.n, amountText(g.qty, g.unit, false), g.pts, g.mn, g.mpts]; }),\n    { text: [0, 1, 3], bg: groups.map(function (g) { return fill(7, CATS[g.cat].bg); }), filter: true, widths: [130, 300, 90, 120, 90, 110, 110] });\n\n  /* 4) รายเดือน — month × card */\n  const M = {};\n  items.forEach(function (e) {\n    const m = e.date.slice(0, 7);\n    const r = M[m] || (M[m] = { red: 0 });\n    if (e.redeem) r.red += Math.abs(e.pts); else r[e.cat] = (r[e.cat] || 0) + e.pts;\n  });\n  const months = Object.keys(M).sort().reverse();\n  const monRows = months.map(function (m) {\n    const r = M[m], vals = CAT_ORDER.map(function (k) { return r[k] || 0; });\n    return [monthLabel(m)].concat(vals, [vals.reduce(function (a, b) { return a + b; }, 0), r.red]);\n  });\n  writeTable(ss, SHEET_MON, 3,\n    ['เดือน'].concat(CAT_ORDER.map(function (k) { return CATS[k].th; }), ['ได้รวม', 'แลกรวม']), monRows,\n    {\n      text: [0], headBgs: ['#5A5060'].concat(CAT_ORDER.map(function (k) { return CATS[k].bg; }), ['#5A5060', '#5A5060']),\n      headFc: ['#FFFFFF'].concat(CAT_ORDER.map(function () { return '#3D3540'; }), ['#FFFFFF', '#FFFFFF']),\n      widths: [100, 120, 110, 110, 100, 100, 90, 100, 90]\n    });\n}\n\nfunction writeTable(ss, name, pos, head, rows, opt) {\n  let sh = ss.getSheetByName(name);\n  const isNew = !sh;\n  if (!sh) sh = ss.insertSheet(name, Math.min(pos, ss.getSheets().length));\n  const f = sh.getFilter();\n  if (f) f.remove();\n  sh.clear();\n  const w = head.length;\n  const hr = sh.getRange(1, 1, 1, w);\n  hr.setValues([head]).setFontWeight('bold').setWrap(true).setVerticalAlignment('middle');\n  hr.setBackgrounds([opt.headBgs || fill(w, '#5A5060')]);\n  hr.setFontColors([opt.headFc || fill(w, '#FFFFFF')]);\n  sh.setFrozenRows(1);\n  if (rows.length) {\n    const rg = sh.getRange(2, 1, rows.length, w);\n    const tc = opt.text || [];\n    rg.setNumberFormats(rows.map(function () { return head.map(function (h, i) { return tc.indexOf(i) >= 0 ? '@' : '#,##0.##'; }); }));\n    rg.setValues(rows);\n    if (opt.bg) rg.setBackgrounds(opt.bg);\n    if (opt.fc) rg.setFontColors(opt.fc);\n    if (opt.boldLast) sh.getRange(rows.length + 1, 1, 1, w).setFontWeight('bold');\n    if (opt.filter) sh.getRange(1, 1, rows.length + 1, w).createFilter();\n  }\n  (opt.foot || []).forEach(function (t, i) {\n    sh.getRange(rows.length + 3 + i, 1).setNumberFormat('@').setValue(t).setFontColor('#9A93A3');\n  });\n  if (isNew && opt.widths) opt.widths.forEach(function (px, i) { sh.setColumnWidth(i + 1, px); });\n  return sh;\n}\n\n/* Hide the app's raw-data sheets and remove the empty default sheet */\nfunction tidySheets(ss) {\n  ['Entries', 'Settings'].forEach(function (n) {\n    const s = ss.getSheetByName(n);\n    if (s && !s.isSheetHidden()) s.hideSheet();\n  });\n  ss.getSheets().forEach(function (s) {\n    const n = s.getName();\n    if ((n === 'Sheet1' || n === 'ชีต1' || n === 'แผ่นงาน1') && s.getLastRow() === 0 && s.getLastColumn() === 0 && ss.getSheets().length > 1) ss.deleteSheet(s);\n  });\n}\n\nfunction fill(n, v) { const a = []; for (let i = 0; i < n; i++) a.push(v); return a; }\nfunction amountText(qty, unit, redeem) {\n  if (redeem || unit === 'custom' || !unit) return '';\n  return (Math.round(qty * 100) / 100) + ' ' + (UNIT_TH[unit] || unit);\n}\nfunction baseName(name) {\n  return String(name).split(' — ')[0].replace(/\\s*\\([^)]*\\)\\s*$/, '').trim();\n}\nfunction monthLabel(ym) {\n  const y = Number(ym.slice(0, 4)), m = Number(ym.slice(5, 7));\n  return (MONTH_TH[m - 1] || ym) + ' ' + (y + 543);\n}\n";
+
+function toRow(e){
+  return {uid:e.gid, category:e.cat, type:e.type||'earn', date:e.date, time:e.time||'', activity_id:e.activityId||'',
+    activity_en:e.nameEN, activity_th:e.nameTH, qty:e.qty, unit:e.unit, points:e.points, note:e.note||'', updated:e.upd||1};
+}
+function fromRow(r){
+  return {gid:String(r.uid), cat:String(r.category), type:r.type==='redeem'?'redeem':'earn', date:String(r.date), time:String(r.time||''),
+    activityId:String(r.activity_id||''), nameEN:String(r.activity_en||''), nameTH:String(r.activity_th||r.activity_en||''),
+    qty:+r.qty||0, unit:String(r.unit||'count'), points:+r.points||0, note:String(r.note||''), upd:+r.updated||1};
+}
+
+function scheduleSync(){
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(()=>syncNow(false), 1500);
+}
+
+function updateSyncPill(){
+  const p = document.getElementById('sync-pill');
+  if(!p) return;
+  if(!syncUrl){ p.style.display='none'; return; }
+  p.style.display='';
+  p.className = 'sync-pill '+(syncState==='busy'?'busy':syncState==='err'?'err':syncState==='ok'?'ok':'');
+  p.textContent = syncState==='busy' ? '⏳ ☁️' : syncState==='err' ? '⚠️ ☁️' : syncState==='ok' ? '✓ ☁️' : '☁️';
+  p.title = syncState==='err' ? L('Could not reach Google Sheet — tap to try again','เชื่อม Google Sheet ไม่ได้ — กดเพื่อลองใหม่') : L('Synced with Google Sheet — tap to sync now','ซิงก์กับ Google Sheet — กดเพื่อซิงก์ทันที');
+}
+
+async function syncNow(manual){
+  if(!syncUrl) return;
+  if(syncing){ syncAgain = true; return; }
+  clearTimeout(syncTimer);
+  syncing = true; syncState = 'busy'; updateSyncPill();
+  const sent = entries.map(toRow);
+  const sentGids = new Set(sent.map(r=>r.uid));
+  const sentTombN = tombs.length;
+  try{
+    const res = await fetch(syncUrl, {method:'POST', body:JSON.stringify({
+      action:'sync', entries:sent, deletes:tombs.slice(),
+      config: configCustom ? currentConfig() : null, configUpdated
+    })});
+    const d = await res.json();
+    if(!d.ok) throw new Error(d.error||'error');
+
+    const before = dataSignature();
+    const serverGids = new Set(d.entries.map(r=>String(r.uid)));
+    const dead = new Set((d.deleted||[]).map(String));
+    const newTombs = tombs.slice(sentTombN);
+    const extra = entries.filter(e=>!sentGids.has(e.gid) && !serverGids.has(e.gid) && !dead.has(e.gid)); // added while we were waiting
+    entries = d.entries.map(fromRow).filter(e=>!newTombs.includes(e.gid) && CATS[e.cat]).concat(extra);
+    entries.sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||'')) || (a.upd||0)-(b.upd||0));
+    uid = 1; entries.forEach(e=>e.id=uid++);
+    tombs = newTombs;
+    if(d.configUpdated && d.configUpdated > configUpdated){
+      if(d.config){ applyConfig(d.config); configCustom = true; } else { applyConfig(null); configCustom = false; }
+      configUpdated = d.configUpdated;
+    }
+    if(d.sheetUrl) sheetUrl = d.sheetUrl;
+    lastSync = Date.now(); syncState = 'ok'; syncError = '';
+    saveAll();
+    if(before !== dataSignature() || currentTab==='settings') softRender();
+    if(extra.length || newTombs.length) syncAgain = true;
+  }catch(err){
+    syncState = 'err'; syncError = String(err && err.message || err);
+    if(manual) alert(L('Could not reach your Google Sheet. Your data is still safe on this device and will be sent next time.\n\n','ยังเชื่อม Google Sheet ไม่ได้ ข้อมูลยังอยู่ในเครื่องนี้ครบ แล้วจะส่งให้รอบถัดไป\n\n')+syncError);
+    if(currentTab==='settings') softRender();
+  }finally{
+    syncing = false; updateSyncPill();
+    if(syncAgain){ syncAgain = false; scheduleSync(); }
+  }
+}
+function dataSignature(){
+  return entries.length+'|'+entries.reduce((s,e)=>s+(e.upd||0)+e.points,0)+'|'+configUpdated;
+}
+/* Redraw after a background sync — but never while the user is typing in a box */
+function softRender(){
+  const a = document.activeElement;
+  if(a && document.getElementById('app').contains(a) && /INPUT|SELECT|TEXTAREA/.test(a.tagName)){ pendingRender = true; return; }
+  pendingRender = false; render(true);
+}
+document.addEventListener('focusout', ()=>setTimeout(()=>{
+  const a = document.activeElement;
+  if(pendingRender && !(a && /INPUT|SELECT|TEXTAREA/.test(a.tagName))) softRender();
+}, 400));
+document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible' && syncUrl) syncNow(false); });
+window.addEventListener('online', ()=>{ if(syncUrl) syncNow(false); });
+
+async function connectSheet(){
+  let url = document.getElementById('sync-url').value.trim();
+  if(!/^https:\/\/script\.google\.com\/.+\/exec/.test(url)){
+    alert(L('That doesn\'t look right. The link should start with https://script.google.com/ and end with /exec','ลิงก์ไม่ถูกต้อง ต้องขึ้นต้นด้วย https://script.google.com/ และลงท้ายด้วย /exec')); return;
+  }
+  url = url.replace(/(\/exec).*$/,'$1');
+  const btn = document.getElementById('sync-connect'); btn.disabled = true; btn.textContent = '⏳';
+  try{
+    const res = await fetch(url);
+    const d = await res.json();
+    if(!d.ok || d.app!=='activity-to-opportunity') throw new Error('not this app');
+    if(!await ask(L(
+      `Connected to “${d.name}”.\n\nThe entries on this device and the ones already in the Sheet will be combined (no doubles). OK?`,
+      `เชื่อมกับ “${d.name}” ได้แล้ว\n\nรายการในเครื่องนี้กับที่มีอยู่ใน Sheet จะถูกรวมกัน (ไม่เบิ้ล) ตกลงไหม?`))){ render(true); return; }
+    syncUrl = url; sheetUrl = d.sheetUrl || '';
+    saveAll(); await syncNow(true);
+    render(true);
+    if(syncState==='ok') alert(L('✓ Linked! From now on every change is sent to your Google Sheet automatically.','✓ เชื่อมสำเร็จ! ต่อจากนี้ทุกการเปลี่ยนแปลงจะส่งเข้า Google Sheet ให้อัตโนมัติ'));
+  }catch(err){
+    alert(L(
+      'Could not connect. Please check:\n• You copied the Web app link (ends with /exec)\n• “Who has access” is set to “Anyone”\n• You pressed Allow when Google asked for permission',
+      'เชื่อมไม่สำเร็จ ลองเช็ค:\n• คัดลอกลิงก์ "เว็บแอป" ที่ลงท้ายด้วย /exec มาครบ\n• ช่อง "ผู้ที่มีสิทธิ์เข้าถึง" เลือก "ทุกคน"\n• กดอนุญาตตอนที่ Google ขอสิทธิ์แล้ว'));
+    render(true);
+  }
+}
+async function disconnectSheet(){
+  if(!await ask(L('Stop syncing with Google Sheet? Your data stays on this device and in the Sheet.','เลิกซิงก์กับ Google Sheet ใช่ไหม? ข้อมูลยังอยู่ทั้งในเครื่องและใน Sheet'))) return;
+  syncUrl = ''; sheetUrl = ''; syncState = 'idle'; tombs = [];
+  saveAll(); updateSyncPill(); render(true);
+}
+function copyScript(){
+  const ta = document.getElementById('script-box');
+  const done = ()=>{ const b=document.getElementById('copy-btn'); b.innerHTML = T('✓ Copied!','✓ คัดลอกแล้ว!'); };
+  if(navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(APPS_SCRIPT).then(done, ()=>{ ta.select(); document.execCommand('copy'); done(); });
+  else { ta.select(); document.execCommand('copy'); done(); }
+}
+function timeAgo(ms){
+  if(!ms) return L('never','ยังไม่เคย');
+  const s = Math.round((Date.now()-ms)/1000);
+  if(s<60) return L('just now','เมื่อสักครู่');
+  if(s<3600) return L(`${Math.round(s/60)} min ago`,`${Math.round(s/60)} นาทีก่อน`);
+  if(s<86400) return L(`${Math.round(s/3600)} h ago`,`${Math.round(s/3600)} ชั่วโมงก่อน`);
+  return L(`${Math.round(s/86400)} days ago`,`${Math.round(s/86400)} วันก่อน`);
+}
+
+function renderSyncPanel(){
+  if(syncUrl){
+    const st = syncState==='err'
+      ? `⚠️ ${T('Last try failed — will retry automatically. Your data is safe on this device.','รอบล่าสุดส่งไม่สำเร็จ — จะลองใหม่เอง ข้อมูลในเครื่องยังอยู่ครบ')}<br><span class="muted">${esc(syncError)}</span>`
+      : `✓ ${T('Linked to Google Sheet','เชื่อมกับ Google Sheet แล้ว')}`;
+    return `
+    <div class="panel wide">
+      <h3>☁️ ${T('Google Sheet sync','ซิงก์กับ Google Sheet')}</h3>
+      <div class="sync-status">${st}<br>
+        <span class="muted">${T('Last sync','ซิงก์ล่าสุด')}: ${timeAgo(lastSync)} · ${T('Waiting to send','รอส่ง')}: ${tombs.length} ${T('deletions','รายการลบ')}</span></div>
+      <p class="muted">${T(
+        'Every change is sent a moment after you make it, and the app also checks the Sheet each time you open it. Use the same link on your other devices so they all share one Sheet.',
+        'ทุกครั้งที่บันทึกหรือลบ แอปจะส่งเข้า Sheet ภายในไม่กี่วินาที และเช็คข้อมูลจาก Sheet ทุกครั้งที่เปิดแอป ถ้าจะใช้อีกเครื่อง ให้วางลิงก์เดียวกันนี้ในเครื่องนั้น ทุกเครื่องจะเห็นข้อมูลชุดเดียวกัน')}</p>
+      <div class="tool-row">
+        <button class="tool-btn" onclick="syncNow(true)">${T('🔄 Sync now','🔄 ซิงก์เดี๋ยวนี้')}</button>
+        ${sheetUrl?`<a class="tool-btn" style="text-decoration:none" href="${esc(sheetUrl)}" target="_blank" rel="noopener">${T('📊 Open my Sheet','📊 เปิด Sheet ของฉัน')}</a>`:''}
+        <button class="tool-btn" onclick="navigator.clipboard&&navigator.clipboard.writeText(syncUrl).then(()=>alert(L('Link copied — paste it on your other device.','คัดลอกลิงก์แล้ว — เอาไปวางในอีกเครื่องได้เลย')))">${T('🔗 Copy link for another device','🔗 คัดลอกลิงก์ไปใช้เครื่องอื่น')}</button>
+        <button class="tool-btn danger" onclick="disconnectSheet()">${T('Disconnect','เลิกเชื่อม')}</button>
+      </div>
+      <p class="muted" style="margin-top:10px;">🔒 ${T(
+        'Anyone who has this link can read and change your points, so keep it to yourself.',
+        'ใครมีลิงก์นี้จะอ่านและแก้แต้มได้ เก็บไว้ใช้เองอย่าแชร์ให้คนอื่นนะคะ')}</p>
+    </div>`;
+  }
+  return `
+    <div class="panel wide">
+      <h3>☁️ ${T('Link to your own Google Sheet (optional)','เชื่อมกับ Google Sheet ของคุณเอง (ไม่บังคับ)')}</h3>
+      <p class="muted">${T(
+        'Your points get copied into a Google Sheet in your own Google Drive. Phone, iPad and computer then all share the same data, and you never need to upload CSV files again. The Sheet also gets ready-made tabs: a timeline log, a summary per card, totals per activity and a month-by-month table. Setup takes about 5 minutes, once.',
+        'แต้มทั้งหมดจะถูกเก็บใน Google Sheet ใน Google Drive ของคุณเอง มือถือ iPad คอมพิวเตอร์ จะเห็นข้อมูลชุดเดียวกัน ไม่ต้องอัปโหลด CSV อีก ใน Sheet จะมีแผ่น บันทึก (ไทม์ไลน์) สรุป แยกกิจกรรม และรายเดือน ทำให้อัตโนมัติ ตั้งค่าครั้งเดียว ใช้เวลาประมาณ 5 นาที')}</p>
+      <p class="muted">💡 ${T('Easiest on a computer. After that, other devices only need the link from step 7.','ทำบนคอมพิวเตอร์จะง่ายที่สุด เครื่องอื่นๆ ใช้แค่ลิงก์จากขั้นที่ 7')}</p>
+      <ol class="steps">
+        <li>${T(
+          `Open <a href="https://sheets.new" target="_blank" rel="noopener"><b>sheets.new</b></a> — a blank Google Sheet opens. Give it a name, e.g. <i>My points</i>.`,
+          `เปิด <a href="https://sheets.new" target="_blank" rel="noopener"><b>sheets.new</b></a> — จะได้ Google Sheet เปล่า ตั้งชื่อ เช่น <i>แต้มของฉัน</i>`)}</li>
+        <li>${T(
+          `In the Sheet's top menu choose <span class="menu">Extensions</span> → <span class="menu">Apps Script</span>. A code page opens in a new tab.`,
+          `ในเมนูด้านบนของ Sheet เลือก <span class="menu">ส่วนขยาย (Extensions)</span> → <span class="menu">Apps Script</span> จะเปิดหน้าโค้ดในแท็บใหม่`)}</li>
+        <li>${T(
+          `Delete everything in the code box, then press the button below and paste (Ctrl+V / ⌘V) into that box.`,
+          `ลบทุกอย่างในกล่องโค้ดทิ้ง แล้วกดปุ่มด้านล่าง จากนั้นวาง (Ctrl+V / ⌘V) ลงในกล่องนั้น`)}
+          <button class="primary ink-btn" id="copy-btn" style="margin-top:8px;" onclick="copyScript()">${T('📋 Copy the code','📋 คัดลอกโค้ด')}</button>
+          <textarea class="codebox" id="script-box" readonly>${esc(APPS_SCRIPT)}</textarea></li>
+        <li>${T(
+          `Press the 💾 <b>Save</b> icon. Then top-right: <span class="menu">Deploy</span> → <span class="menu">New deployment</span>. Click the ⚙️ gear next to “Select type” → <span class="menu">Web app</span>.`,
+          `กดไอคอน 💾 <b>บันทึก</b> แล้วไปมุมขวาบน กด <span class="menu">การทำให้ใช้งานได้ (Deploy)</span> → <span class="menu">การทำให้ใช้งานได้รายการใหม่ (New deployment)</span> กดรูปเฟือง ⚙️ ข้าง “เลือกประเภท” → <span class="menu">เว็บแอป (Web app)</span>`)}</li>
+        <li>${T(
+          `Set <b>Execute as</b> = <span class="menu">Me</span> and <b>Who has access</b> = <span class="menu">Anyone</span>. Press <span class="menu">Deploy</span>.`,
+          `ตั้ง <b>ดำเนินการในฐานะ (Execute as)</b> = <span class="menu">ฉัน (Me)</span> และ <b>ผู้ที่มีสิทธิ์เข้าถึง (Who has access)</b> = <span class="menu">ทุกคน (Anyone)</span> แล้วกด <span class="menu">ทำให้ใช้งานได้ (Deploy)</span>`)}</li>
+        <li>${T(
+          `Google asks for permission: <span class="menu">Authorize access</span> → pick your account → it warns “Google hasn't verified this app” → click <span class="menu">Advanced</span> → <span class="menu">Go to … (unsafe)</span> → <span class="menu">Allow</span>. (This warning is normal: the “app” is the code you just pasted, running only in your own account.)`,
+          `Google จะขอสิทธิ์: กด <span class="menu">ให้สิทธิ์เข้าถึง</span> → เลือกบัญชีของคุณ → จะขึ้นเตือน “Google ยังไม่ได้ยืนยันแอปนี้” → กด <span class="menu">ขั้นสูง (Advanced)</span> → <span class="menu">ไปที่ … (ไม่ปลอดภัย)</span> → <span class="menu">อนุญาต (Allow)</span> (คำเตือนนี้เป็นปกติ เพราะ “แอป” ก็คือโค้ดที่เราเพิ่งวางเอง ทำงานในบัญชีของเราเท่านั้น)`)}</li>
+        <li>${T(
+          `Copy the <b>Web app URL</b> (it ends with <b>/exec</b>), paste it here and press Connect.`,
+          `คัดลอก <b>URL ของเว็บแอป</b> (ลงท้ายด้วย <b>/exec</b>) มาวางในช่องนี้ แล้วกดเชื่อมต่อ`)}
+          <input type="text" id="sync-url" placeholder="https://script.google.com/macros/s/…/exec" style="margin-top:8px;">
+          <button class="primary other-btn" id="sync-connect" onclick="connectSheet()">${T('🔗 Connect','🔗 เชื่อมต่อ')}</button></li>
+      </ol>
+    </div>`;
+}
+
+/* ===== In-page dialogs (phone previews and some browsers silently block the built-in pop-ups) ===== */
+function ask(msg, okText, cancelText){
+  return new Promise(resolve=>{
+    const bg = document.createElement('div');
+    bg.className = 'modal-bg'; bg.style.zIndex = 200;
+    bg.innerHTML = `<div class="modal"><p style="white-space:pre-line;margin:0 0 6px;line-height:1.55;font-size:.92rem;">${esc(msg)}</p>
+      <button class="primary ink-btn" data-v="1">${esc(okText||L('OK','ตกลง'))}</button>
+      <button class="secondary" data-v="0">${esc(cancelText||L('Cancel','ยกเลิก'))}</button></div>`;
+    bg.addEventListener('click', ev=>{
+      const v = ev.target.dataset && ev.target.dataset.v;
+      if(v!==undefined || ev.target===bg){ bg.remove(); resolve(v==='1'); }
+    });
+    document.body.appendChild(bg);
+  });
+}
+window.alert = function(msg){
+  const bg = document.createElement('div');
+  bg.className = 'modal-bg'; bg.style.zIndex = 210;
+  bg.innerHTML = `<div class="modal"><p style="white-space:pre-line;margin:0 0 6px;line-height:1.55;font-size:.92rem;">${esc(msg)}</p>
+    <button class="primary ink-btn">${esc(L('OK','ตกลง'))}</button></div>`;
+  bg.addEventListener('click', ev=>{ if(ev.target===bg || ev.target.tagName==='BUTTON') bg.remove(); });
+  document.body.appendChild(bg);
+};
+
+/* ============== LANGUAGE ============== */
+function setLang(l){
+  lang = l;
+  document.body.className = 'lang-'+l;
+  document.documentElement.lang = l;
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+  document.getElementById('btn-th').classList.toggle('active', l==='th');
+  render(true);
+}
+
+/* ============== INIT ============== */
+loadAll();
+setLang(lang);
+if(syncUrl) syncNow(false);
+</script>
+</body>
+</html>
