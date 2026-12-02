@@ -202,6 +202,9 @@
   .empty-state{text-align:center; padding:24px 10px; color:var(--ink-soft); font-size:.85rem;}
 
   .tool-row{display:flex; gap:8px; margin-top:10px; flex-wrap:wrap;}
+  .own-bar{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:10px; padding:8px 10px; border-radius:10px; background:rgba(0,0,0,.04); font-size:.9rem;}
+  .own-bar .reset-btn{margin-left:auto;}
+  .own-edit{border:0; background:none; cursor:pointer; font-size:.95rem; padding:0 4px; vertical-align:middle;}
   .set-pages{display:flex; gap:6px; background:rgba(0,0,0,.06); padding:5px; border-radius:14px;}
   .set-pages button{flex:1; white-space:nowrap; border:0; background:none; padding:11px 8px; border-radius:10px; font:inherit; font-weight:600; color:var(--ink-soft); cursor:pointer;}
   .set-pages button.on{background:#fff; color:var(--ink); box-shadow:0 1px 4px rgba(0,0,0,.12);}
@@ -311,6 +314,11 @@
   .nav-ic.active{background:var(--ink); border-color:var(--ink);}
   .top-right{flex-wrap:wrap; justify-content:flex-end;}
   @media (max-width:520px){ .brand .tokens{display:none;} .brand{font-size:1.05rem;} .lang-toggle button{padding:6px 9px;} }
+  .home-bar{display:flex; align-items:center; justify-content:center; gap:8px; width:100%; min-height:56px; margin:0 0 12px; padding:12px 16px;
+    border:0; border-radius:16px; background:var(--ink); color:#fff; font-family:'Sarabun',sans-serif; font-weight:700; font-size:1.15rem;
+    cursor:pointer; box-shadow:0 3px 10px rgba(0,0,0,.15);}
+  .home-bar:active{transform:scale(.98);}
+  .home-bottom{margin-top:8px; padding-bottom:70px;}
   .back-link{display:inline-block; border:none; background:none; color:var(--ink-soft); font-family:'Sarabun',sans-serif; font-weight:600; font-size:.8rem; cursor:pointer; padding:0 0 8px; margin:0;}
   .banner .banner-btn{display:inline-block; margin-left:6px; border:none; background:var(--ink); color:#fff; border-radius:8px; padding:5px 10px; font-family:'Sarabun',sans-serif; font-weight:700; font-size:.78rem; cursor:pointer;}
   .rc-bar{height:6px; background:var(--line); border-radius:99px; overflow:hidden; margin-top:4px;}
@@ -386,8 +394,8 @@
 <main id="app"></main>
 
 <footer>
-  <span class="en">Saved automatically in this browser. Download a full CSV backup about once a week.</span>
-  <span class="th">บันทึกอัตโนมัติในเบราว์เซอร์นี้แล้ว — ดาวน์โหลด CSV สำรองทั้งหมดสัปดาห์ละครั้งนะคะ</span>
+  <span class="en">Saved automatically in this browser. Back up about once a week in ⚙️ Settings.</span>
+  <span class="th">บันทึกอัตโนมัติในเบราว์เซอร์นี้แล้ว — สำรองข้อมูลสัปดาห์ละครั้งที่ ⚙️ ตั้งค่า นะคะ</span>
 </footer>
 
 <script>
@@ -817,7 +825,7 @@ function buildTabs(){
   const items = [['dashboard','🏠','Overview','ภาพรวม'],['settings','⚙️','Settings','ตั้งค่า'],['help','❓','How to use','วิธีใช้']];
   bar.innerHTML = items.map(([k,ic,en,th])=>`<button class="nav-ic ${currentTab===k?'active':''}" title="${L(en,th)}" aria-label="${L(en,th)}" onclick="goTab('${k}')">${ic}</button>`).join('');
 }
-function backLink(){ return `<button class="back-link" onclick="goTab('dashboard')">← ${T('Overview','ภาพรวม')}</button>`; }
+function backLink(){ return `<button class="home-bar" onclick="goTab('dashboard')">🏠 ${T('Back to home','กลับหน้าแรก')}</button>`; }
 
 /* ============== MAIN RENDER ============== */
 function render(keepScroll){
@@ -831,6 +839,7 @@ function render(keepScroll){
   else if(currentTab==='help') app.innerHTML = renderHelp();
   else if(currentTab==='housework') app.innerHTML = renderHousework();
   else { app.innerHTML = renderCategory(currentTab); updateCatPreview(currentTab); }
+  if(currentTab!=='dashboard') app.insertAdjacentHTML('beforeend', `<div class="wide home-bottom">${backLink()}</div>`);
   window.scrollTo(0, keepScroll ? y : 0);
   updateSyncPill();
   renderClock();
@@ -1038,7 +1047,7 @@ function historyPanel(c){
       <div class="tool-row">
         <button class="tool-btn" onclick="downloadCSV('${c.key}')">${T('⬇ Download this card as CSV','⬇ ดาวน์โหลดเฉพาะหมวดนี้')}</button>
       </div>
-      <p class="muted" style="margin-top:8px;">${T('To upload a backup, use the Overview tab.','จะอัปโหลดไฟล์สำรอง ไปที่แท็บภาพรวมนะคะ')}</p>
+      <p class="muted" style="margin-top:8px;">${T('Backup and restore are in ⚙️ Settings.','สำรองและกู้คืนข้อมูล อยู่ที่ ⚙️ ตั้งค่า')}</p>
     </div>`;
 }
 
@@ -1212,7 +1221,7 @@ function renderHousework(){
       const rate = u ? `+${fmt(it.points)} ${T('pts / '+u.enOne,'แต้ม/'+u.thOne)}` : `+${fmt(it.points)} ${T('pts','แต้ม')}`;
       return `
       <div class="check-item${done>0?' done-today':''}">
-        <div class="ci-main"><div class="txt">${T(esc(it.nameEN),esc(it.nameTH))}${badge}</div><div class="pts">${rate}</div></div>
+        <div class="ci-main"><div class="txt">${T(esc(it.nameEN),esc(it.nameTH))}${badge}${isOwn(it)?` <button class="own-edit" title="${L('Fix / delete','แก้ไข / ลบ')}" onclick="quickAddChore('${gk}','${it.id}')">✏️</button>`:''}</div><div class="pts">${rate}</div></div>
         ${qtyBox}
         <button class="done-btn" onclick="logHousework('${gk}','${it.id}')">${T('Done ✓','ทำแล้ว ✓')}</button>
       </div>`;
@@ -1869,7 +1878,7 @@ function undoEntry(gid){
 /* ============== SMALL INPUT DIALOG ============== */
 function askInput(msg, placeholder, type){
   return new Promise(resolve=>{
-    const bg = document.createElement('div'); bg.className = 'modal-bg'; bg.style.zIndex = 220;
+    const bg = document.createElement('div'); bg.className = 'modal-bg'; bg.style.zIndex = 300;
     bg.innerHTML = `<div class="modal"><p style="margin:0 0 10px;white-space:pre-line;font-size:.95rem;line-height:1.5;">${esc(msg)}</p>
       <input type="${type||'text'}" id="ask-in" ${type==='number'?'step="any" min="0" inputmode="decimal"':''} placeholder="${esc(placeholder||'')}">
       <button class="primary ink-btn" data-v="1">${esc(L('OK','ตกลง'))}</button>
@@ -2125,14 +2134,14 @@ function renderHelp(){
       'Good things you do earn points on a card (Dharma, Intellect, Volunteer, Housework, Health, Other — or cards you add). Each card is its own purse. Spend points on rewards you set yourself.',
       'ทำสิ่งดีแล้วได้แต้มเข้าหมวด (ปฏิบัติธรรม สติปัญญา อาสา งานบ้าน สุขภาพ อื่นๆ หรือหมวดที่เพิ่มเอง) แต่ละหมวดแยกกระเป๋า แล้วเอาแต้มไปแลกรางวัลที่ตั้งไว้เอง'), true)}
     ${sec(T('🧭 Moving around','🧭 การไปหน้าต่างๆ'), T(
-      'Tap a card on the Overview to open it. The three round buttons at the top right are 🏠 Overview, ⚙️ Settings and ❓ How to use. “← Overview” at the top of each page takes you back.',
-      'แตะการ์ดหมวดในหน้าภาพรวมเพื่อเข้าหมวดนั้น ปุ่มกลม 3 ปุ่มมุมขวาบนคือ 🏠 ภาพรวม · ⚙️ ตั้งค่า · ❓ วิธีใช้ และทุกหน้ามี “← ภาพรวม” ด้านบนให้กดกลับ'))}
+      'Tap a card on the Overview to open it. The three round buttons at the top right are 🏠 Overview, ⚙️ Settings and ❓ How to use. The big <b>🏠 Back to home</b> bar at the top and bottom of every page takes you back to the first page.',
+      'แตะการ์ดหมวดในหน้าภาพรวมเพื่อเข้าหมวดนั้น ปุ่มกลม 3 ปุ่มมุมขวาบนคือ 🏠 ภาพรวม · ⚙️ ตั้งค่า · ❓ วิธีใช้ และทุกหน้ามีแถบใหญ่ <b>🏠 กลับหน้าแรก</b> ทั้งด้านบนและด้านล่าง กดแล้วกลับหน้าแรก'))}
     ${sec(T('⚡ Logging fast','⚡ บันทึกให้เร็ว'), T(
       '<ol><li>Open a card, pick an activity, type the amount, tap <b>☆ Add to quick log</b>.</li><li>On the Overview, that activity is now a button — one tap logs it.</li><li><b>Done recently</b> shows your last activities; tap one to log it again today.</li><li>Logged by mistake? Tap <b>Undo</b> on the black bar at the bottom (6 seconds).</li></ol>',
       '<ol><li>เข้าหมวด เลือกกิจกรรม ใส่จำนวน แล้วกด <b>☆ ใส่ในบันทึกด่วน</b></li><li>ที่หน้าภาพรวม กิจกรรมนั้นจะเป็นปุ่ม แตะครั้งเดียวบันทึกเลย</li><li><b>ทำล่าสุด</b> แสดงกิจกรรมที่เพิ่งทำ แตะเพื่อบันทึกซ้ำวันนี้</li><li>กดผิด? กด <b>ยกเลิก</b> ที่แถบดำด้านล่าง (มีเวลา 6 วินาที)</li></ol>')+go('dashboard','Go to Overview','ไปหน้าภาพรวม'))}
     ${sec(T('➕ Logging on a card','➕ บันทึกในหน้าหมวด'), T(
-      'Tap an activity button (most-used ones are on top; type in 🔍 to search; groups fold open and shut), then type the amount and tap <b>Add entry</b>. Missing an activity? Tap <b>➕ New activity</b> at the end of the list to add it to that card right away (housework: <b>➕ Add chore</b>). For activities with several parts (e.g. minutes + rounds) there is one box per part. Not on the list? Choose <b>⋯ Other</b> and type the points. If an activity has a daily limit, a 📏 line shows how much is left.',
-      'แตะปุ่มกิจกรรม (ที่ใช้บ่อยอยู่บนสุด พิมพ์ในช่อง 🔍 เพื่อค้นหา กลุ่มต่างๆ กดเปิด/ปิดได้) แล้วใส่จำนวน กด <b>บันทึกแต้ม</b> ถ้าไม่มีกิจกรรมที่ต้องการ กด <b>➕ เพิ่มกิจกรรมใหม่</b> ท้ายรายการ เพิ่มเข้าหมวดนั้นได้ทันที (งานบ้านกด <b>➕ เพิ่มงาน</b>) กิจกรรมที่มีหลายส่วน (เช่น นาที + รอบ) จะมีช่องกรอกแยกแต่ละส่วน ถ้าไม่มีในรายการ เลือก <b>⋯ อื่นๆ</b> แล้วกรอกแต้มเอง ถ้ากิจกรรมมีเพดานต่อวัน จะมีบรรทัด 📏 บอกว่าเหลืออีกเท่าไหร่'))}
+      'Tap an activity button (most-used ones are on top; type in 🔍 to search; groups fold open and shut), then type the amount and tap <b>Add entry</b>. Missing an activity? Tap <b>➕ New activity</b> at the end of the list to add it to that card right away (housework: <b>➕ Add chore</b>). Typed it wrong? Activities you added yourself show ✍️ — tap one and a <b>✏️ Fix / delete</b> bar appears under the list; chores you added have a ✏️ next to the name. Points you already logged stay the same. For activities with several parts (e.g. minutes + rounds) there is one box per part. Not on the list? Choose <b>⋯ Other</b> and type the points. If an activity has a daily limit, a 📏 line shows how much is left.',
+      'แตะปุ่มกิจกรรม (ที่ใช้บ่อยอยู่บนสุด พิมพ์ในช่อง 🔍 เพื่อค้นหา กลุ่มต่างๆ กดเปิด/ปิดได้) แล้วใส่จำนวน กด <b>บันทึกแต้ม</b> ถ้าไม่มีกิจกรรมที่ต้องการ กด <b>➕ เพิ่มกิจกรรมใหม่</b> ท้ายรายการ เพิ่มเข้าหมวดนั้นได้ทันที (งานบ้านกด <b>➕ เพิ่มงาน</b>) พิมพ์ผิด? กิจกรรมที่เพิ่มเองจะมีเครื่องหมาย ✍️ แตะกิจกรรมนั้นแล้วจะมีแถบ <b>✏️ แก้ไข / ลบ</b> ขึ้นใต้รายการ ส่วนงานบ้านที่เพิ่มเองมีปุ่ม ✏️ ข้างชื่อ แต้มที่บันทึกไปแล้วไม่เปลี่ยน กิจกรรมที่มีหลายส่วน (เช่น นาที + รอบ) จะมีช่องกรอกแยกแต่ละส่วน ถ้าไม่มีในรายการ เลือก <b>⋯ อื่นๆ</b> แล้วกรอกแต้มเอง ถ้ากิจกรรมมีเพดานต่อวัน จะมีบรรทัด 📏 บอกว่าเหลืออีกเท่าไหร่'))}
     ${sec(T('⏱️ Clock: stopwatch & alarm','⏱️ นาฬิกา: จับเวลาและตั้งปลุก'), T(
       'The small dark clock at the bottom right goes with you to every page. Tap it to open, tap — to make it small again.<ul><li><b>⏱️ Stopwatch</b>: ▶ to start, ❚❚ to pause, ↺ to reset.</li><li><b>🔔 Alarm</b>: pick 5–60 minutes (or type your own) and tap ▶. A soft bell starts it; when time is up the bell rings three times.</li><li>The clock only keeps time — type the minutes into the activity yourself.</li><li>Keep the app open and the sound on. If the phone locks, the bell may wait until you open the app again.</li></ul>',
       'นาฬิกาสีเข้มเล็กๆ มุมขวาล่างจะตามไปทุกหน้า แตะเพื่อเปิด กด — เพื่อย่อเล็กลง<ul><li><b>⏱️ จับเวลา</b>: กด ▶ เริ่ม · ❚❚ พัก · ↺ เริ่มใหม่</li><li><b>🔔 ตั้งปลุก</b>: เลือก 5–60 นาที (หรือพิมพ์เอง) แล้วกด ▶ จะมีระฆังเบาๆ ตอนเริ่ม พอครบเวลาระฆังดัง 3 ครั้ง</li><li>นาฬิกาแค่จับเวลา ไม่บันทึกแต้มเอง ให้กรอกจำนวนนาทีในกิจกรรมเอง</li><li>เปิดแอพค้างไว้และเปิดเสียงไว้ ถ้าล็อกจอ ระฆังอาจดังตอนกลับมาเปิดแอพ</li></ul>'))}
@@ -2196,7 +2205,7 @@ let pickerOpen = {};   // remembers which groups are open on each card
 function renderPicker(catKey){
   const c = CATS[catKey], acts = c.activities||[], use = usage30(catKey), sel = lastAct[catKey];
   const btn = (a, extra)=>`<button class="act-btn ${a.id===sel?'on':''}" data-id="${esc(a.id)}" data-s="${esc((a.nameTH+' '+a.nameEN+' '+(a.group||'')+' '+(a.groupEN||'')).toLowerCase())}" onclick="pickAct('${catKey}','${esc(a.id)}')">
-      <b>${a.pin?'⚡ ':''}${esc(L(a.nameEN,a.nameTH))}</b><small>${esc(rateText(a))}${extra||''}</small></button>`;
+      <b>${a.pin?'⚡ ':''}${esc(L(a.nameEN,a.nameTH))}</b><small>${isOwn(a)?'✍️ ':''}${esc(rateText(a))}${extra||''}</small></button>`;
   const top = acts.filter(a=>use[a.id]).sort((x,y)=>use[y.id]-use[x.id]).slice(0,6);
   const groups = []; const byG = {};
   acts.forEach(a=>{ const g = groupLabel(a) || ''; if(!(g in byG)){ byG[g] = []; groups.push(g); } byG[g].push(a); });
@@ -2217,13 +2226,15 @@ function renderPicker(catKey){
       ${COMMON_ACTIVITIES.map(a=>btn(a)).join('')}
       <button class="act-btn add" onclick="quickAddActivity('${catKey}')"><b>➕ ${T('New activity','เพิ่มกิจกรรมใหม่')}</b><small>${T('add it to this card','เพิ่มเข้าหมวดนี้')}</small></button>
     </div>
-    <p class="muted" id="pick-none" style="display:none">${T('Nothing found. Tap “➕ New activity” to add it.','ไม่พบกิจกรรม กด “➕ เพิ่มกิจกรรมใหม่” เพื่อเพิ่มได้เลย')}</p>`;
+    <p class="muted" id="pick-none" style="display:none">${T('Nothing found. Tap “➕ New activity” to add it.','ไม่พบกิจกรรม กด “➕ เพิ่มกิจกรรมใหม่” เพื่อเพิ่มได้เลย')}</p>
+    <div id="own-bar-${catKey}">${ownBar(catKey)}</div>`;
 }
 function pickAct(catKey, id){
   lastAct[catKey] = id;
   document.getElementById('f-activity').value = id;
   document.querySelectorAll('.act-btn').forEach(b=>b.classList.toggle('on', b.dataset.id===id));
   updateCatPreview(catKey);
+  const ob = document.getElementById('own-bar-'+catKey); if(ob) ob.innerHTML = ownBar(catKey);
   const f = document.getElementById('log-form');
   if(f) f.scrollIntoView({behavior:'smooth', block:'start'});
 }
@@ -2252,69 +2263,101 @@ function matchGroup(catKey, v){
 function groupsOf(catKey){ return [...new Set((CATS[catKey].activities||[]).map(a=>a.group).filter(Boolean))]; }
 
 /* Add a new activity right from the card page */
-function quickAddActivity(catKey){
+/* Activities you added yourself (id starts with u_) can be fixed or removed right from the card page */
+function isOwn(item){ return !!(item && String(item.id).startsWith('u_')); }
+function quickAddActivity(catKey, editId){
   const groups = groupsOf(catKey);
+  const list = CATS[catKey].activities || [];
+  const old = editId ? list.find(x=>x.id===editId) : null;
   const bg = document.createElement('div'); bg.className = 'modal-bg'; bg.style.zIndex = 220;
   bg.innerHTML = `<div class="modal">
-    <h3 style="margin:0 0 8px">➕ ${T('New activity','เพิ่มกิจกรรมใหม่')} — ${esc(CATS[catKey].icon)} ${T(esc(CATS[catKey].nameEN),esc(CATS[catKey].nameTH))}</h3>
-    <label>${T('Name (Thai)','ชื่อกิจกรรม (ไทย)')}</label><input type="text" id="qa-th">
-    <label>${T('Name (English, optional)','ชื่อภาษาอังกฤษ (ไม่ใส่ก็ได้)')}</label><input type="text" id="qa-en">
-    <label>${T('Group (optional)','กลุ่ม (ไม่ใส่ก็ได้)')}</label><input type="text" id="qa-group" list="qa-groups" placeholder="${L('e.g. Chanting','เช่น สวดมนต์')}">
+    <h3 style="margin:0 0 8px">${old?'✏️ '+T('Fix activity','แก้ไขกิจกรรม'):'➕ '+T('New activity','เพิ่มกิจกรรมใหม่')} — ${esc(CATS[catKey].icon)} ${T(esc(CATS[catKey].nameEN),esc(CATS[catKey].nameTH))}</h3>
+    <label>${T('Name (Thai)','ชื่อกิจกรรม (ไทย)')}</label><input type="text" id="qa-th" value="${old?esc(old.nameTH):''}">
+    <label>${T('Name (English, optional)','ชื่อภาษาอังกฤษ (ไม่ใส่ก็ได้)')}</label><input type="text" id="qa-en" value="${old && old.nameEN!==old.nameTH?esc(old.nameEN):''}">
+    <label>${T('Group (optional)','กลุ่ม (ไม่ใส่ก็ได้)')}</label><input type="text" id="qa-group" list="qa-groups" value="${old?esc(old.group||''):''}" placeholder="${L('e.g. Chanting','เช่น สวดมนต์')}">
     <datalist id="qa-groups">${groups.map(g=>`<option value="${esc(g)}">`).join('')}</datalist>
     <div class="row2">
-      <div><label>${T('Counted in','นับเป็น')}</label><select id="qa-unit">${unitOptions('count')}</select></div>
-      <div><label>${T('Points per unit','แต้มต่อหน่วย')}</label><input type="number" id="qa-rate" step="any" value="5"></div>
+      <div><label>${T('Counted in','นับเป็น')}</label><select id="qa-unit">${unitOptions(old?old.unit:'count')}</select></div>
+      <div><label>${T('Points per unit','แต้มต่อหน่วย')}</label><input type="number" id="qa-rate" step="any" value="${old?(+old.rate||0):5}"></div>
     </div>
-    <p class="muted" style="margin-top:6px">${T('Daily limits, several-part points and quick log can be set later in Settings.','เพดานต่อวัน แต้มหลายส่วน และบันทึกด่วน ตั้งเพิ่มได้ทีหลังในหน้าตั้งค่า')}</p>
-    <button class="primary ink-btn" data-v="1">${T('Add','เพิ่ม')}</button>
+    <p class="muted" style="margin-top:6px">${old?T('Entries you already logged keep their name and points.','รายการที่บันทึกไปแล้วยังใช้ชื่อและแต้มเดิม'):T('Daily limits, several-part points and quick log can be set later in Settings.','เพดานต่อวัน แต้มหลายส่วน และบันทึกด่วน ตั้งเพิ่มได้ทีหลังในหน้าตั้งค่า')}</p>
+    <button class="primary ink-btn" data-v="1">${old?T('Save','บันทึก'):T('Add','เพิ่ม')}</button>
+    ${old?`<button class="primary red-btn" data-v="del">🗑 ${T('Delete this activity','ลบกิจกรรมนี้')}</button>`:''}
     <button class="secondary" data-v="0">${T('Cancel','ยกเลิก')}</button></div>`;
-  bg.addEventListener('click', ev=>{
+  bg.addEventListener('click', async ev=>{
     const v = ev.target.closest('[data-v]');
     if(ev.target===bg || (v && v.dataset.v==='0')){ bg.remove(); return; }
     if(!v) return;
+    if(v.dataset.v==='del'){
+      if(!await ask(L(`Delete “${old.nameEN}”?\nPoints you already logged with it stay.`,`ลบ “${old.nameTH}” ใช่ไหม?\nแต้มที่บันทึกไปแล้วไม่หาย`), L('Delete','ลบ'))) return;
+      const i = list.indexOf(old); if(i>=0) list.splice(i,1);
+      if(lastAct[catKey]===old.id) delete lastAct[catKey];
+      bg.remove(); markConfigChanged(); render(true);
+      toast(L(`Deleted “${old.nameEN}”.`,`ลบ “${old.nameTH}” แล้ว`));
+      return;
+    }
     let th = document.getElementById('qa-th').value.trim(), en = document.getElementById('qa-en').value.trim();
     if(!th && !en){ alert(L('Please type a name.','กรุณาพิมพ์ชื่อกิจกรรม')); return; }
     if(!th) th = en; if(!en) en = th;
-    const a = {id:'u_'+Date.now().toString(36), nameEN:en, nameTH:th, unit:document.getElementById('qa-unit').value, rate:parseFloat(document.getElementById('qa-rate').value)||0};
-    const g = document.getElementById('qa-group').value.trim(); if(g){ [a.group, a.groupEN] = matchGroup(catKey, g); }
-    if(a.unit==='multi') a.factors = [{th:'นาที', en:'Minutes', unit:'min', rate:a.rate||1, q:0}, {th:'รอบ', en:'Rounds', unit:'count', rate:5, q:0}];
-    CATS[catKey].activities = CATS[catKey].activities || [];
-    CATS[catKey].activities.push(a);
+    const unit = document.getElementById('qa-unit').value, rate = parseFloat(document.getElementById('qa-rate').value)||0;
+    const a = old || {id:'u_'+Date.now().toString(36)};
+    Object.assign(a, {nameEN:en, nameTH:th, unit, rate});
+    const g = document.getElementById('qa-group').value.trim();
+    if(g){ [a.group, a.groupEN] = matchGroup(catKey, g); } else { delete a.group; delete a.groupEN; }
+    if(unit==='multi' && !a.factors) a.factors = [{th:'นาที', en:'Minutes', unit:'min', rate:rate||1, q:0}, {th:'รอบ', en:'Rounds', unit:'count', rate:5, q:0}];
+    if(!old){ CATS[catKey].activities = list; list.push(a); }
     lastAct[catKey] = a.id; if(g) pickerOpen[catKey+'|'+groupLabel(a)] = true;
     bg.remove(); markConfigChanged(); render(true);
-    toast(L(`Added “${en}”. It's selected — fill in the amount below.`,`เพิ่ม “${th}” แล้ว เลือกไว้ให้แล้ว กรอกจำนวนด้านล่างได้เลย`));
+    toast(old ? L(`Saved “${en}”.`,`แก้ไข “${th}” แล้ว`) : L(`Added “${en}”. It's selected — fill in the amount below.`,`เพิ่ม “${th}” แล้ว เลือกไว้ให้แล้ว กรอกจำนวนด้านล่างได้เลย`));
   });
   document.body.appendChild(bg);
-  document.getElementById('qa-th').focus();
+  const inp = document.getElementById('qa-th'); inp.focus(); if(old) inp.select();
+}
+function ownBar(catKey){
+  const a = (CATS[catKey].activities||[]).find(x=>x.id===lastAct[catKey]);
+  if(!isOwn(a)) return '';
+  return `<div class="own-bar">✍️ ${T('You added','คุณเพิ่มเอง')}: <b>${esc(L(a.nameEN,a.nameTH))}</b>
+    <button class="reset-btn" onclick="quickAddActivity('${catKey}','${esc(a.id)}')">✏️ ${T('Fix / delete','แก้ไข / ลบ')}</button></div>`;
 }
 
 /* Add a chore to the housework checklist right from the housework page */
-function quickAddChore(){
+function quickAddChore(editG, editId){
   const groups = CATS.housework.checklist;
+  const old = editId ? (groups[editG].items||[]).find(x=>x.id===editId) : null;
   const bg = document.createElement('div'); bg.className = 'modal-bg'; bg.style.zIndex = 220;
   bg.innerHTML = `<div class="modal">
-    <h3 style="margin:0 0 8px">➕ ${T('New chore','เพิ่มงานบ้าน')}</h3>
-    <label>${T('Name (Thai)','ชื่องาน (ไทย)')}</label><input type="text" id="qc-th">
-    <label>${T('Name (English, optional)','ชื่อภาษาอังกฤษ (ไม่ใส่ก็ได้)')}</label><input type="text" id="qc-en">
+    <h3 style="margin:0 0 8px">${old?'✏️ '+T('Fix chore','แก้ไขงานบ้าน'):'➕ '+T('New chore','เพิ่มงานบ้าน')}</h3>
+    <label>${T('Name (Thai)','ชื่องาน (ไทย)')}</label><input type="text" id="qc-th" value="${old?esc(old.nameTH):''}">
+    <label>${T('Name (English, optional)','ชื่อภาษาอังกฤษ (ไม่ใส่ก็ได้)')}</label><input type="text" id="qc-en" value="${old && old.nameEN!==old.nameTH?esc(old.nameEN):''}">
     <div class="row2">
-      <div><label>${T('How often','ทำบ่อยแค่ไหน')}</label><select id="qc-g">${Object.entries(groups).map(([k,g])=>`<option value="${k}">${esc(L(g.nameEN,g.nameTH))}</option>`).join('')}</select></div>
-      <div><label>${T('Points','แต้ม')}</label><input type="number" id="qc-pts" step="any" value="10"></div>
+      <div><label>${T('How often','ทำบ่อยแค่ไหน')}</label><select id="qc-g">${Object.entries(groups).map(([k,g])=>`<option value="${k}" ${k===editG?'selected':''}>${esc(L(g.nameEN,g.nameTH))}</option>`).join('')}</select></div>
+      <div><label>${T('Points','แต้ม')}</label><input type="number" id="qc-pts" step="any" value="${old?(+old.points||0):10}"></div>
     </div>
-    <label>${T('Counted','นับแบบ')}</label><select id="qc-unit">${perUnitOptions('')}</select>
-    <button class="primary green-btn" data-v="1">${T('Add','เพิ่ม')}</button>
+    <label>${T('Counted','นับแบบ')}</label><select id="qc-unit">${perUnitOptions(old?(old.perUnit||''):'')}</select>
+    <button class="primary green-btn" data-v="1">${old?T('Save','บันทึก'):T('Add','เพิ่ม')}</button>
+    ${old?`<button class="primary red-btn" data-v="del">🗑 ${T('Delete this chore','ลบงานนี้')}</button>`:''}
     <button class="secondary" data-v="0">${T('Cancel','ยกเลิก')}</button></div>`;
-  bg.addEventListener('click', ev=>{
+  bg.addEventListener('click', async ev=>{
     const v = ev.target.closest('[data-v]');
     if(ev.target===bg || (v && v.dataset.v==='0')){ bg.remove(); return; }
     if(!v) return;
+    if(v.dataset.v==='del'){
+      if(!await ask(L(`Delete “${old.nameEN}”?\nPoints you already logged with it stay.`,`ลบ “${old.nameTH}” ใช่ไหม?\nแต้มที่บันทึกไปแล้วไม่หาย`), L('Delete','ลบ'))) return;
+      const arr = groups[editG].items; arr.splice(arr.indexOf(old),1);
+      bg.remove(); markConfigChanged(); render(true);
+      toast(L(`Deleted “${old.nameEN}”.`,`ลบ “${old.nameTH}” แล้ว`)); return;
+    }
     let th = document.getElementById('qc-th').value.trim(), en = document.getElementById('qc-en').value.trim();
     if(!th && !en){ alert(L('Please type a name.','กรุณาพิมพ์ชื่องาน')); return; }
     if(!th) th = en; if(!en) en = th;
-    const it = {id:'u_'+Date.now().toString(36), nameEN:en, nameTH:th, points:parseFloat(document.getElementById('qc-pts').value)||0};
-    const pu = document.getElementById('qc-unit').value; if(pu) it.perUnit = pu;
-    groups[document.getElementById('qc-g').value].items.push(it);
+    const it = old || {id:'u_'+Date.now().toString(36)};
+    Object.assign(it, {nameEN:en, nameTH:th, points:parseFloat(document.getElementById('qc-pts').value)||0});
+    const pu = document.getElementById('qc-unit').value; if(pu) it.perUnit = pu; else delete it.perUnit;
+    const ng = document.getElementById('qc-g').value;
+    if(old && ng!==editG){ const arr = groups[editG].items; arr.splice(arr.indexOf(old),1); }
+    if(!old || ng!==editG) groups[ng].items.push(it);
     bg.remove(); markConfigChanged(); render(true);
-    toast(L(`Added “${en}” to the checklist.`,`เพิ่ม “${th}” ในเช็คลิสต์แล้ว`));
+    toast(old ? L(`Saved “${en}”.`,`แก้ไข “${th}” แล้ว`) : L(`Added “${en}” to the checklist.`,`เพิ่ม “${th}” ในเช็คลิสต์แล้ว`));
   });
   document.body.appendChild(bg);
   document.getElementById('qc-th').focus();
@@ -2849,7 +2892,7 @@ function renderSyncPanel(){
 function ask(msg, okText, cancelText){
   return new Promise(resolve=>{
     const bg = document.createElement('div');
-    bg.className = 'modal-bg'; bg.style.zIndex = 200;
+    bg.className = 'modal-bg'; bg.style.zIndex = 300;
     bg.innerHTML = `<div class="modal"><p style="white-space:pre-line;margin:0 0 6px;line-height:1.55;font-size:.92rem;">${esc(msg)}</p>
       <button class="primary ink-btn" data-v="1">${esc(okText||L('OK','ตกลง'))}</button>
       <button class="secondary" data-v="0">${esc(cancelText||L('Cancel','ยกเลิก'))}</button></div>`;
@@ -2862,7 +2905,7 @@ function ask(msg, okText, cancelText){
 }
 window.alert = function(msg){
   const bg = document.createElement('div');
-  bg.className = 'modal-bg'; bg.style.zIndex = 210;
+  bg.className = 'modal-bg'; bg.style.zIndex = 300;
   bg.innerHTML = `<div class="modal"><p style="white-space:pre-line;margin:0 0 6px;line-height:1.55;font-size:.92rem;">${esc(msg)}</p>
     <button class="primary ink-btn">${esc(L('OK','ตกลง'))}</button></div>`;
   bg.addEventListener('click', ev=>{ if(ev.target===bg || ev.target.tagName==='BUTTON') bg.remove(); });
